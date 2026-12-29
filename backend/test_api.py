@@ -14,7 +14,7 @@ def test_schemes():
     r = client.get("/api/schemes")
     assert r.status_code == 200
     data = r.json()
-    assert len(data) >= 6
+    assert len(data["items"]) >= 6
 
 
 def test_ravi_demo_report():

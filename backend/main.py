@@ -15,6 +15,7 @@ from database import get_connection, init_db
 from dataset_engine import analyze_synthetic_dataset, generate_synthetic_dataset
 from doc_processor import process_document
 from rule_engine import evaluate_application
+from ai_assistant import generate_grounded_reply
 
 init_db()
 
@@ -180,22 +181,8 @@ class ChatRequest(BaseModel):
 
 @app.post("/api/assistant/chat")
 def assistant_chat(req: ChatRequest) -> Dict[str, str]:
-    t = req.message.lower()
-    if any(w in t for w in ["document", "paper", "proof", "prepare"]):
-        ans = "Start with the document list on the official scheme page. Requests can include identity, residence, income, education, or household records, but requirements differ. Avoid sharing document numbers here."
-    elif any(w in t for w in ["educat", "school", "student", "scholar"]):
-        ans = "For education support, check your study level, institution, location, and any published income or category criteria. Confirm eligibility, deadlines, and required documents on the official education department page."
-    elif any(w in t for w in ["farm", "agri", "livelihood", "work", "job", "skill", "employ"]):
-        ans = "Support can depend on location, work situation, and the programme. Search the relevant official department or local administration site, then verify eligibility, dates, and application steps there."
-    elif any(w in t for w in ["health", "medical"]):
-        ans = "Health support rules vary by location and household circumstances. Check the official health department or programme portal for coverage and current enrollment steps."
-    elif any(w in t for w in ["housing", "home", "rent"]):
-        ans = "Housing programmes may use different location, household, and income criteria. Start with the official housing department or local authority and confirm current application steps."
-    elif any(w in t for w in ["official", "verify", "real", "source", "scam"]):
-        ans = "Look for a page published by the responsible government department or an official government portal. Confirm the scheme name, latest date, eligibility, application URL, and contact details."
-    else:
-        ans = "I can help with education, livelihood, health, housing, family support, document preparation, or checking official sources. Share only general details."
-    return {"answer": ans, "mode": "local-deterministic"}
+    schemes_data = list_schemes().get("items", [])
+    return generate_grounded_reply(req.message, schemes_data)
 
 
 class EligibilityCheckRequest(BaseModel):
