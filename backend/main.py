@@ -6,10 +6,12 @@ import uuid
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
 
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, Header, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, RedirectResponse, StreamingResponse
 from pydantic import BaseModel, Field
+
+from auth import get_user_by_token, init_auth_tables, login_user, logout_token, register_user
 
 from database import get_connection, init_db
 from dataset_engine import analyze_synthetic_dataset, generate_synthetic_dataset
@@ -18,6 +20,7 @@ from rule_engine import evaluate_application
 from ai_assistant import generate_grounded_reply
 
 init_db()
+init_auth_tables()
 
 app = FastAPI(
     title="BLINDSPOT API",
@@ -173,6 +176,38 @@ def redirect_portal_html():
 @app.get("/api/health")
 def health() -> Dict[str, str]:
     return {"status": "ok", "service": "BLINDSPOT API", "mode": "synthetic-demo"}
+
+
+class AuthRequest(BaseModel):
+    email: str
+    password: str
+    name: Optional[str] = ""
+
+
+@app.post("/api/auth/register")
+def auth_register(req: AuthRequest) -> Dict[str, Any]:
+    return register_user(req.email, req.password, req.name or "")
+
+
+@app.post("/api/auth/login")
+def auth_login(req: AuthRequest) -> Dict[str, Any]:
+    return login_user(req.email, req.password)
+
+
+@app.post("/api/auth/logout")
+def auth_logout(authorization: Optional[str] = Header(default=None)) -> Dict[str, str]:
+    if authorization and authorization.startswith("Bearer "):
+        logout_token(authorization.split(" ", 1)[1])
+    return {"status": "logged_out"}
+
+
+@app.get("/api/auth/me")
+def auth_me(authorization: Optional[str] = Header(default=None)) -> Dict[str, Any]:
+    token = authorization.split(" ", 1)[1] if authorization and authorization.startswith("Bearer ") else None
+    user = get_user_by_token(token)
+    if not user:
+        raise HTTPException(status_code=401, detail="Not authenticated.")
+    return {"user": user}
 
 
 class ChatRequest(BaseModel):
