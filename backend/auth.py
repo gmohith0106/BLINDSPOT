@@ -39,7 +39,7 @@ def _hash_password(password: str, salt: str) -> str:
     return hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt.encode("utf-8"), 120000).hex()
 
 
-def register_user(email: str, password: str, name: str = "", role: str = "citizen") -> Dict[str, Any]:
+def register_user(email: str, password: str, name: str = "", role: str = "citizen", category: str = "Student") -> Dict[str, Any]:
     init_auth_tables()
     email_clean = email.strip().lower()
     if len(password) < 8:
@@ -67,7 +67,7 @@ def register_user(email: str, password: str, name: str = "", role: str = "citize
 
     return {
         "token": token,
-        "user": {"id": user_id, "email": email_clean, "name": name.strip(), "role": role},
+        "user": {"id": user_id, "email": email_clean, "name": name.strip(), "role": role, "category": category},
     }
 
 

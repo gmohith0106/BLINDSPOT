@@ -32,14 +32,32 @@ const COLORS = ["#14B8A6", "#22D3EE", "#0F172A", "#64748B", "#F59E0B"];
 
 export default function DashboardPage() {
   const [data, setData] = useState<DashboardData | null>(null);
+  const [recs, setRecs] = useState<{ scheme_id: string; name: string; eligibility_status: string; official_url: string; summary: string }[]>([]);
+  const [userCategory, setUserCategory] = useState<string>("Student");
+  const [userName, setUserName] = useState<string>("");
   const [loading, setLoading] = useState(true);
   const [resetting, setResetting] = useState(false);
+  const [showResetModal, setShowResetModal] = useState(false);
+  const [resetMessage, setResetMessage] = useState("");
 
   const load = async () => {
     setLoading(true);
     try {
-      const res = await fetchApi<DashboardData>("/api/dashboard");
+      const saved = typeof window !== "undefined" ? localStorage.getItem("blindspot_user") : null;
+      const parsed = saved ? JSON.parse(saved) : null;
+      const cat = parsed?.category || "Student";
+      const email = parsed?.email || "citizen@blindspot.local";
+      setUserCategory(cat);
+      setUserName(parsed?.name?.trim() || "");
+
+      const [res, recRes] = await Promise.all([
+        fetchApi<DashboardData>(`/api/dashboard?category=${encodeURIComponent(cat)}`),
+        fetchApi<{ items: { scheme_id: string; name: string; eligibility_status: string; official_url: string; summary: string }[] }>(
+          `/api/recommendations?email=${encodeURIComponent(email)}&category=${encodeURIComponent(cat)}`
+        ),
+      ]);
       setData(res);
+      setRecs(recRes.items || []);
     } finally {
       setLoading(false);
     }
@@ -53,7 +71,10 @@ export default function DashboardPage() {
     setResetting(true);
     try {
       await fetchApi("/api/demo/reset", { method: "POST" });
+      setShowResetModal(false);
       await load();
+      setResetMessage("Sample data successfully reset.");
+      setTimeout(() => setResetMessage(""), 4000);
     } finally {
       setResetting(false);
     }
@@ -65,7 +86,9 @@ export default function DashboardPage() {
         {/* Welcome Banner */}
         <div className="rounded-2xl bg-[#eaf5ec] border border-[#d8f3dc] text-[#172b22] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
           <div>
-            <h1 className="text-2xl font-bold">Welcome to BLINDSPOT</h1>
+            <h1 className="text-2xl font-bold">
+              {userName ? `Hello, ${userName}! 👋` : "Welcome to BLINDSPOT"}
+            </h1>
             <p className="text-[#52665a] text-sm mt-1">
               Investigate applications, detect systemic blindspots, and monitor data quality.
             </p>
@@ -78,7 +101,7 @@ export default function DashboardPage() {
               Investigate Application <ArrowRight className="w-4 h-4" />
             </Link>
             <button
-              onClick={handleReset}
+              onClick={() => setShowResetModal(true)}
               disabled={resetting}
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-[#f2f8f3] text-[#2d6a4f] text-sm font-medium border border-[#e1eae3] transition-colors"
             >
@@ -87,6 +110,40 @@ export default function DashboardPage() {
             </button>
           </div>
         </div>
+
+        {resetMessage && (
+          <div className="p-3.5 rounded-xl bg-[#eaf5ec] border border-[#d8f3dc] text-[#2d6a4f] text-sm font-medium">
+            {resetMessage}
+          </div>
+        )}
+
+        {showResetModal && (
+          <div className="fixed inset-0 z-50 bg-black/40 flex items-center justify-center p-4">
+            <div className="bg-white rounded-2xl border border-[#e1eae3] max-w-md w-full p-6 shadow-xl space-y-4">
+              <h2 className="text-lg font-bold text-[#172b22]">Reset Entire Sample Environment?</h2>
+              <p className="text-sm text-[#64776c]">
+                This will clear all sample applications, investigation records, demo reports, ML predictions, sample analytics and generated demo results.
+              </p>
+              <div className="flex justify-end gap-3 pt-2">
+                <button
+                  type="button"
+                  onClick={() => setShowResetModal(false)}
+                  className="px-4 py-2 rounded-xl border border-[#e1eae3] text-sm font-medium text-[#52665a] hover:bg-[#f6f9f7]"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="button"
+                  onClick={handleReset}
+                  disabled={resetting}
+                  className="px-4 py-2 rounded-xl bg-[#2d6a4f] hover:bg-[#24583f] text-white text-sm font-semibold disabled:opacity-60"
+                >
+                  {resetting ? "Resetting..." : "Confirm Reset"}
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* KPI Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -115,6 +172,41 @@ export default function DashboardPage() {
             </p>
           </div>
         </div>
+
+        {/* Automatic Personalised Recommendations */}
+        {recs.length > 0 && (
+          <div className="bg-white p-6 rounded-2xl border border-[#e1eae3] shadow-sm space-y-4">
+            <div className="flex items-center justify-between">
+              <div>
+                <h2 className="text-base font-semibold text-[#172b22]">
+                  Recommended Schemes for {userCategory}
+                </h2>
+                <p className="text-xs text-[#64776c]">
+                  Automatically matched from your saved category and profile.
+                </p>
+              </div>
+              <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#eaf5ec] text-[#2d6a4f]">
+                {userCategory}
+              </span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {recs.slice(0, 3).map((r) => (
+                <div key={r.scheme_id} className="p-4 rounded-xl border border-[#e1eae3] bg-[#f6f9f7] flex flex-col justify-between gap-3">
+                  <div>
+                    <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#eaf5ec] text-[#2d6a4f]">
+                      {r.eligibility_status}
+                    </span>
+                    <h3 className="font-semibold text-sm text-[#172b22] mt-2">{r.name}</h3>
+                    <p className="text-xs text-[#64776c] mt-1">{r.summary}</p>
+                  </div>
+                  <a href={r.official_url} target="_blank" rel="noopener noreferrer" className="text-xs font-semibold text-[#2d6a4f] hover:underline">
+                    Official Portal →
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Charts */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">

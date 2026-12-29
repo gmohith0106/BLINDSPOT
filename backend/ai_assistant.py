@@ -3,26 +3,32 @@ from typing import Any, Dict, List
 import httpx
 
 
-def generate_grounded_reply(message: str, schemes: List[Dict[str, Any]]) -> Dict[str, str]:
+def generate_grounded_reply(
+    message: str,
+    schemes: List[Dict[str, Any]],
+    user_category: str = "Citizen",
+) -> Dict[str, str]:
     """
     Server-side AI assistant using Google Gemini when GEMINI_API_KEY is configured,
     with a deterministic, scheme-grounded fallback when no key is set.
     """
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    model = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash").strip()
     scheme_context = "\n".join(
-        f"- {s['name']} ({s['category']}): {s['summary']} | Required: {', '.join(s.get('required_documents', []))}"
-        for s in schemes[:10]
+        f"- {s['name']} ({s['category']}): {s['summary']} | Required: {', '.join(s.get('required_documents', []))} | URL: {s.get('official_url', '')}"
+        for s in schemes[:12]
     )
 
     if api_key and api_key != "your_api_key_here":
         prompt = (
-            "You are the BLINDSPOT Assistant. Answer in simple, clear English (or Telugu if the user writes in Telugu). "
-            "Only use the verified scheme information below. Never invent scheme rules or guarantee eligibility/approval. "
+            "You are the BLINDSPOT AI Assistant. Answer in simple, clear English (or Telugu if the user writes in Telugu). "
+            f"The user's verified category is: {user_category}. "
+            "Only use the verified scheme information below. Never invent scheme names, benefit amounts, or URLs, and never guarantee eligibility/approval. "
             "Do not ask for Aadhaar, bank, or sensitive personal numbers.\n\n"
             f"Verified Schemes:\n{scheme_context}\n\nUser Question: {message}"
         )
         try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={api_key}"
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
             resp = httpx.post(
                 url,
                 json={"contents": [{"parts": [{"text": prompt}]}]},

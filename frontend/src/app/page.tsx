@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Shield, ArrowRight, FileSearch, ScanText, ShieldAlert, FileCheck2 } from "lucide-react";
+import { Scroll3DBackground } from "@/components/Scroll3DBackground";
 
 const FEATURES = [
   {
@@ -29,7 +30,8 @@ const FEATURES = [
 
 export default function LandingPage() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#f7faf8] text-[#172b22] overflow-hidden">
+    <div className="min-h-screen flex flex-col bg-[#f7faf8] text-[#172b22] overflow-hidden relative">
+      <Scroll3DBackground />
       {/* Top Navbar */}
       <header className="border-b border-[#e3ebe5] bg-[#f7faf8]/90 backdrop-blur sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
@@ -50,10 +52,10 @@ export default function LandingPage() {
               Methodology
             </Link>
             <Link
-              href="/investigate"
+              href="/login"
               className="px-4 py-2 rounded-lg bg-[#2d6a4f] hover:bg-[#24583f] text-white font-semibold transition-colors"
             >
-              Get Started
+              Sign In
             </Link>
           </nav>
         </div>
@@ -115,16 +117,18 @@ export default function LandingPage() {
             </div>
           </motion.div>
 
-          {/* 4-Step Feature Cards */}
-          <div className="mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {/* 4-Step Feature Cards with 3D Scroll Reveal */}
+          <div className="mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5" style={{ perspective: "1000px" }}>
             {FEATURES.map((f, idx) => {
               const Icon = f.icon;
               return (
                 <motion.div
                   key={f.title}
-                  initial={{ opacity: 0, y: 16 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.15 + idx * 0.08 }}
+                  initial={{ opacity: 0, y: 24, rotateX: 12 }}
+                  whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ delay: 0.1 + idx * 0.08, duration: 0.45 }}
+                  whileHover={{ y: -6, rotateX: 2 }}
                   className="p-6 rounded-2xl bg-white border border-[#e3ebe5] hover:border-[#2d6a4f]/50 transition-all shadow-sm"
                 >
                   <div className="w-10 h-10 rounded-xl bg-[#eaf5ec] flex items-center justify-center text-[#2d6a4f] mb-4">

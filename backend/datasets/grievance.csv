@@ -1,0 +1,801 @@
+grievance_id,grievance_text,category,assigned_department,priority,district,status
+GRV0001,There has been no water supply in Ward 4 for three days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Low,Tirupati,Submitted
+GRV0002,The road in Railway Colony has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Low,Chittoor,Submitted
+GRV0003,The streetlights in several streets of Green Colony are not switching on at night.,Electricity,Electricity Department,Low,Nellore,In Progress
+GRV0004,Garbage has not been collected from Main Road for one month.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,Under Review
+GRV0005,The ration shop near the health centre in Main Road was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Tirupati,In Progress
+GRV0006,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Submitted
+GRV0007,The drinking water and sanitation facilities at the health centre in Ward 7 need attention.,Public Health Services,Public Health Department,High,Nellore,In Progress
+GRV0008,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Medium,Annamayya,Submitted
+GRV0009,Residents of Ward 7 are receiving very low water pressure. The issue has continued for one week.,Water Supply,Municipal Water Department,Medium,Annamayya,Under Review
+GRV0010,There is no proper bus service connecting Market Street with the nearby town.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Under Review
+GRV0011,The streetlights in several streets of South Colony are not switching on at night.,Electricity,Electricity Department,Medium,Annamayya,Under Review
+GRV0012,Drainage water is stagnating near the community hall in Main Road. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,High,Annamayya,Resolved
+GRV0013,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,High,Annamayya,Under Review
+GRV0014,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,In Progress
+GRV0015,There is a long wait for basic services at the government hospital serving Railway Colony.,Public Health Services,Public Health Department,Low,Chittoor,Resolved
+GRV0016,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Chittoor,Resolved
+GRV0017,"A water pipeline is leaking near the water tank in Ward 7, causing water wastage.",Water Supply,Municipal Water Department,Medium,Kadapa,In Progress
+GRV0018,The road in Ward 4 has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,High,Annamayya,In Progress
+GRV0019,There have been frequent power cuts in Lake Road for three days.,Electricity,Electricity Department,Medium,Annamayya,Under Review
+GRV0020,The public area in Ward 7 needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,Under Review
+GRV0021,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,High,Nellore,Submitted
+GRV0022,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Low,Annamayya,In Progress
+GRV0023,The primary health centre near the main junction in Ward 4 has no doctor available during working hours.,Public Health Services,Public Health Department,High,Tirupati,Resolved
+GRV0024,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Kadapa,Under Review
+GRV0025,The public drinking water tap near the water tank in New Extension is not working.,Water Supply,Municipal Water Department,High,Chittoor,In Progress
+GRV0026,A damaged road near the health centre in North Street is causing traffic problems.,Road and Transport,Public Works and Transport Department,High,Kadapa,Submitted
+GRV0027,The streetlight near the government school in Green Colony is not working.,Electricity,Electricity Department,Low,Nellore,Under Review
+GRV0028,The public area in Green Colony needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Tirupati,Under Review
+GRV0029,My ration shop in Ward 4 did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Annamayya,Resolved
+GRV0030,"I submitted my pension application in New Extension, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,High,Nellore,Resolved
+GRV0031,The primary health centre near the village office in Main Road has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Tirupati,Resolved
+GRV0032,"I submitted the required documents for a scheme in Railway Colony, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,High,Tirupati,Submitted
+GRV0033,There has been no water supply in Railway Colony for two days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Low,Chittoor,Resolved
+GRV0034,The street in Railway Colony becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Resolved
+GRV0035,The streetlights in several streets of Ward 7 are not switching on at night.,Electricity,Electricity Department,High,Tirupati,Submitted
+GRV0036,The public dustbin near the water tank in Ward 12 is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Submitted
+GRV0037,The ration shop near the community hall in Railway Colony was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Kadapa,In Progress
+GRV0038,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Under Review
+GRV0039,The ambulance service did not arrive after a request from Green Colony.,Public Health Services,Public Health Department,Medium,Tirupati,In Progress
+GRV0040,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,Under Review
+GRV0041,There has been no water supply in New Extension for three days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Low,Tirupati,Under Review
+GRV0042,A damaged road near the main junction in Ward 7 is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Nellore,Submitted
+GRV0043,Our electricity connection in North Street has had repeated interruptions.,Electricity,Electricity Department,High,Chittoor,In Progress
+GRV0044,The public dustbin near the water tank in Lake Road is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,Resolved
+GRV0045,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Nellore,Submitted
+GRV0046,My eligible pension payment has not been credited for two weeks.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Submitted
+GRV0047,The primary health centre near the public market in Market Street has no doctor available during working hours.,Public Health Services,Public Health Department,Medium,Nellore,In Progress
+GRV0048,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Medium,Nellore,In Progress
+GRV0049,There has been no water supply in Ward 12 for two days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,High,Nellore,Under Review
+GRV0050,There is no proper bus service connecting Lake Road with the nearby town.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Resolved
+GRV0051,A damaged electric pole near the government school in Ward 4 needs inspection.,Electricity,Electricity Department,Medium,Annamayya,Submitted
+GRV0052,Garbage has not been collected from Market Street for one month.,Sanitation and Waste,Municipal Sanitation Department,High,Chittoor,Resolved
+GRV0053,I have not received the ration entitlement for this month in South Colony.,Public Distribution System,Civil Supplies Department,Low,Tirupati,Under Review
+GRV0054,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Kadapa,Under Review
+GRV0055,The government health centre in Lake Road does not have the prescribed medicines available.,Public Health Services,Public Health Department,High,Chittoor,Under Review
+GRV0056,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,High,Chittoor,Under Review
+GRV0057,Residents of Main Road are receiving very low water pressure. The issue has continued for ten days.,Water Supply,Municipal Water Department,Low,Annamayya,Resolved
+GRV0058,The street in Lake Road becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Low,Tirupati,Resolved
+GRV0059,The streetlight near the village office in Green Colony is not working.,Electricity,Electricity Department,Medium,Chittoor,Under Review
+GRV0060,Garbage has not been collected from North Street for ten days.,Sanitation and Waste,Municipal Sanitation Department,Medium,Tirupati,In Progress
+GRV0061,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Nellore,In Progress
+GRV0062,My eligible pension payment has not been credited for three days.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Submitted
+GRV0063,The government health centre in Village Centre does not have the prescribed medicines available.,Public Health Services,Public Health Department,Medium,Annamayya,Resolved
+GRV0064,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Chittoor,In Progress
+GRV0065,There has been no water supply in South Colony for two days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Medium,Nellore,Under Review
+GRV0066,There is no proper bus service connecting Railway Colony with the nearby town.,Road and Transport,Public Works and Transport Department,High,Nellore,In Progress
+GRV0067,There have been frequent power cuts in South Colony for two weeks.,Electricity,Electricity Department,Medium,Kadapa,In Progress
+GRV0068,There is an unpleasant smell because waste is not cleared in South Colony.,Sanitation and Waste,Municipal Sanitation Department,Low,Kadapa,Resolved
+GRV0069,The ration shop near the public market in Village Centre was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,In Progress
+GRV0070,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Resolved
+GRV0071,The drinking water and sanitation facilities at the health centre in Old Town need attention.,Public Health Services,Public Health Department,Medium,Chittoor,Submitted
+GRV0072,"I submitted the required documents for a scheme in New Extension, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,High,Chittoor,In Progress
+GRV0073,Residents of Main Road are receiving very low water pressure. The issue has continued for three days.,Water Supply,Municipal Water Department,Low,Chittoor,Resolved
+GRV0074,The road in Main Road has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Nellore,Under Review
+GRV0075,Our electricity connection in Old Town has had repeated interruptions.,Electricity,Electricity Department,Low,Tirupati,Submitted
+GRV0076,There is an unpleasant smell because waste is not cleared in Green Colony.,Sanitation and Waste,Municipal Sanitation Department,Medium,Tirupati,Under Review
+GRV0077,My ration shop in Old Town did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Nellore,In Progress
+GRV0078,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,High,Nellore,Resolved
+GRV0079,The primary health centre near the village office in South Colony has no doctor available during working hours.,Public Health Services,Public Health Department,Medium,Chittoor,In Progress
+GRV0080,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Medium,Annamayya,Under Review
+GRV0081,The public drinking water tap near the health centre in Market Street is not working.,Water Supply,Municipal Water Department,Low,Chittoor,Under Review
+GRV0082,A damaged road near the bus stand in South Colony is causing traffic problems.,Road and Transport,Public Works and Transport Department,Low,Kadapa,Resolved
+GRV0083,A damaged electric pole near the village office in New Extension needs inspection.,Electricity,Electricity Department,Low,Kadapa,Resolved
+GRV0084,The public area in South Colony needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Tirupati,In Progress
+GRV0085,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Nellore,Under Review
+GRV0086,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Kadapa,In Progress
+GRV0087,The drinking water and sanitation facilities at the health centre in South Colony need attention.,Public Health Services,Public Health Department,High,Nellore,Submitted
+GRV0088,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,Resolved
+GRV0089,Residents of Ward 4 are receiving very low water pressure. The issue has continued for ten days.,Water Supply,Municipal Water Department,Medium,Kadapa,In Progress
+GRV0090,There is no proper bus service connecting Main Road with the nearby town.,Road and Transport,Public Works and Transport Department,High,Kadapa,In Progress
+GRV0091,There have been frequent power cuts in Old Town for one month.,Electricity,Electricity Department,Medium,Annamayya,Under Review
+GRV0092,Garbage has not been collected from Main Road for two days.,Sanitation and Waste,Municipal Sanitation Department,High,Chittoor,Submitted
+GRV0093,I have not received the ration entitlement for this month in Ward 12.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,Under Review
+GRV0094,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Low,Nellore,Submitted
+GRV0095,The primary health centre near the government school in Lake Road has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Annamayya,Resolved
+GRV0096,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,Submitted
+GRV0097,The public drinking water tap near the government school in North Street is not working.,Water Supply,Municipal Water Department,High,Annamayya,Resolved
+GRV0098,There is no proper bus service connecting Ward 7 with the nearby town.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Resolved
+GRV0099,There have been frequent power cuts in Railway Colony for one month.,Electricity,Electricity Department,High,Kadapa,Under Review
+GRV0100,There is an unpleasant smell because waste is not cleared in Ward 12.,Sanitation and Waste,Municipal Sanitation Department,Medium,Nellore,Resolved
+GRV0101,The biometric machine at the ration shop in Railway Colony is not working.,Public Distribution System,Civil Supplies Department,High,Tirupati,In Progress
+GRV0102,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Kadapa,In Progress
+GRV0103,The government health centre in Old Town does not have the prescribed medicines available.,Public Health Services,Public Health Department,Medium,Annamayya,In Progress
+GRV0104,"I submitted the required documents for a scheme in Lake Road, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Low,Chittoor,Submitted
+GRV0105,Residents of South Colony are receiving very low water pressure. The issue has continued for ten days.,Water Supply,Municipal Water Department,Medium,Chittoor,Resolved
+GRV0106,A damaged road near the community hall in Old Town is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Under Review
+GRV0107,A damaged electric pole near the health centre in North Street needs inspection.,Electricity,Electricity Department,Medium,Annamayya,Resolved
+GRV0108,The public area in Market Street needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,In Progress
+GRV0109,The ration shop near the main junction in Ward 7 was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Nellore,Under Review
+GRV0110,"I submitted my pension application in Green Colony, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,In Progress
+GRV0111,The government health centre in Green Colony does not have the prescribed medicines available.,Public Health Services,Public Health Department,Medium,Annamayya,Submitted
+GRV0112,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,In Progress
+GRV0113,Residents of North Street are receiving very low water pressure. The issue has continued for two days.,Water Supply,Municipal Water Department,High,Nellore,In Progress
+GRV0114,A damaged road near the village office in Old Town is causing traffic problems.,Road and Transport,Public Works and Transport Department,Low,Tirupati,In Progress
+GRV0115,Our electricity connection in Ward 7 has had repeated interruptions.,Electricity,Electricity Department,Medium,Nellore,Submitted
+GRV0116,The public dustbin near the public market in Ward 12 is overflowing.,Sanitation and Waste,Municipal Sanitation Department,High,Tirupati,Resolved
+GRV0117,I have not received the ration entitlement for this month in Village Centre.,Public Distribution System,Civil Supplies Department,Medium,Kadapa,In Progress
+GRV0118,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Submitted
+GRV0119,The primary health centre near the main junction in North Street has no doctor available during working hours.,Public Health Services,Public Health Department,Medium,Chittoor,Under Review
+GRV0120,My application for a government benefit has been pending for three days.,Government Scheme Access,Government Scheme Facilitation,Low,Kadapa,Resolved
+GRV0121,The public drinking water tap near the main junction in Ward 4 is not working.,Water Supply,Municipal Water Department,Medium,Kadapa,Submitted
+GRV0122,The street in Lake Road becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Low,Chittoor,Under Review
+GRV0123,A damaged electric pole near the government school in Ward 12 needs inspection.,Electricity,Electricity Department,Low,Annamayya,In Progress
+GRV0124,There is an unpleasant smell because waste is not cleared in Ward 7.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,In Progress
+GRV0125,I have not received the ration entitlement for this month in New Extension.,Public Distribution System,Civil Supplies Department,Low,Tirupati,Resolved
+GRV0126,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Low,Nellore,Submitted
+GRV0127,The ambulance service did not arrive after a request from Village Centre.,Public Health Services,Public Health Department,Medium,Kadapa,In Progress
+GRV0128,My application for a government benefit has been pending for one month.,Government Scheme Access,Government Scheme Facilitation,High,Tirupati,Resolved
+GRV0129,The public drinking water tap near the health centre in Railway Colony is not working.,Water Supply,Municipal Water Department,Medium,Chittoor,In Progress
+GRV0130,A damaged road near the village office in South Colony is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Submitted
+GRV0131,Our electricity connection in Ward 7 has had repeated interruptions.,Electricity,Electricity Department,Medium,Kadapa,Submitted
+GRV0132,The public area in Old Town needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Low,Annamayya,Resolved
+GRV0133,The biometric machine at the ration shop in Main Road is not working.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,In Progress
+GRV0134,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Low,Nellore,Under Review
+GRV0135,The primary health centre near the railway crossing in Lake Road has no doctor available during working hours.,Public Health Services,Public Health Department,Medium,Tirupati,Under Review
+GRV0136,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,High,Kadapa,In Progress
+GRV0137,"A water pipeline is leaking near the public market in South Colony, causing water wastage.",Water Supply,Municipal Water Department,High,Kadapa,Under Review
+GRV0138,A damaged road near the bus stand in New Extension is causing traffic problems.,Road and Transport,Public Works and Transport Department,Low,Nellore,Under Review
+GRV0139,There have been frequent power cuts in Lake Road for one week.,Electricity,Electricity Department,High,Nellore,In Progress
+GRV0140,Garbage has not been collected from Lake Road for two weeks.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Under Review
+GRV0141,The biometric machine at the ration shop in New Extension is not working.,Public Distribution System,Civil Supplies Department,Medium,Nellore,Resolved
+GRV0142,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Low,Kadapa,Under Review
+GRV0143,The drinking water and sanitation facilities at the health centre in Ward 4 need attention.,Public Health Services,Public Health Department,Medium,Kadapa,Resolved
+GRV0144,My application for a government benefit has been pending for three days.,Government Scheme Access,Government Scheme Facilitation,Medium,Nellore,In Progress
+GRV0145,There has been no water supply in Old Town for two weeks. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,High,Tirupati,Under Review
+GRV0146,A damaged road near the bus stand in North Street is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,In Progress
+GRV0147,The streetlights in several streets of South Colony are not switching on at night.,Electricity,Electricity Department,Low,Annamayya,Resolved
+GRV0148,Drainage water is stagnating near the village office in North Street. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Low,Tirupati,Under Review
+GRV0149,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,High,Tirupati,Resolved
+GRV0150,"I submitted my pension application in South Colony, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Low,Tirupati,In Progress
+GRV0151,The ambulance service did not arrive after a request from Market Street.,Public Health Services,Public Health Department,Low,Kadapa,Under Review
+GRV0152,My application for a government benefit has been pending for two weeks.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,Under Review
+GRV0153,Our area in Village Centre has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Annamayya,Resolved
+GRV0154,There is no proper bus service connecting North Street with the nearby town.,Road and Transport,Public Works and Transport Department,High,Nellore,Under Review
+GRV0155,There have been frequent power cuts in Old Town for two weeks.,Electricity,Electricity Department,Medium,Kadapa,In Progress
+GRV0156,There is an unpleasant smell because waste is not cleared in Lake Road.,Sanitation and Waste,Municipal Sanitation Department,High,Tirupati,Under Review
+GRV0157,The biometric machine at the ration shop in Village Centre is not working.,Public Distribution System,Civil Supplies Department,Medium,Annamayya,Submitted
+GRV0158,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,High,Tirupati,Resolved
+GRV0159,The ambulance service did not arrive after a request from Main Road.,Public Health Services,Public Health Department,High,Chittoor,Under Review
+GRV0160,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Low,Tirupati,In Progress
+GRV0161,Our area in Ward 4 has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Low,Annamayya,In Progress
+GRV0162,A damaged road near the main junction in Ward 12 is causing traffic problems.,Road and Transport,Public Works and Transport Department,High,Annamayya,In Progress
+GRV0163,The streetlight near the village office in Lake Road is not working.,Electricity,Electricity Department,Medium,Annamayya,Submitted
+GRV0164,There is an unpleasant smell because waste is not cleared in Ward 7.,Sanitation and Waste,Municipal Sanitation Department,High,Kadapa,In Progress
+GRV0165,My ration shop in Main Road did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,Resolved
+GRV0166,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Submitted
+GRV0167,The primary health centre near the community hall in Old Town has no doctor available during working hours.,Public Health Services,Public Health Department,High,Nellore,In Progress
+GRV0168,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Annamayya,Resolved
+GRV0169,There has been no water supply in Ward 12 for two days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Medium,Kadapa,Submitted
+GRV0170,The road near the railway crossing in Green Colony has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Resolved
+GRV0171,The streetlights in several streets of South Colony are not switching on at night.,Electricity,Electricity Department,Medium,Kadapa,Resolved
+GRV0172,Drainage water is stagnating near the health centre in Ward 4. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,In Progress
+GRV0173,My ration shop in North Street did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Annamayya,Submitted
+GRV0174,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,High,Kadapa,Submitted
+GRV0175,The primary health centre near the community hall in North Street has no doctor available during working hours.,Public Health Services,Public Health Department,High,Chittoor,Under Review
+GRV0176,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Low,Chittoor,Under Review
+GRV0177,The public drinking water tap near the bus stand in Main Road is not working.,Water Supply,Municipal Water Department,Low,Chittoor,Under Review
+GRV0178,The road in Lake Road has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Under Review
+GRV0179,There have been frequent power cuts in Market Street for two weeks.,Electricity,Electricity Department,Medium,Chittoor,In Progress
+GRV0180,Garbage has not been collected from Ward 12 for two weeks.,Sanitation and Waste,Municipal Sanitation Department,Low,Tirupati,Resolved
+GRV0181,The biometric machine at the ration shop in Main Road is not working.,Public Distribution System,Civil Supplies Department,Medium,Kadapa,Under Review
+GRV0182,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Tirupati,Submitted
+GRV0183,The drinking water and sanitation facilities at the health centre in Railway Colony need attention.,Public Health Services,Public Health Department,Low,Kadapa,Submitted
+GRV0184,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Nellore,In Progress
+GRV0185,Our area in Village Centre has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Nellore,Resolved
+GRV0186,The road near the government school in Main Road has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Nellore,Under Review
+GRV0187,Our electricity connection in Old Town has had repeated interruptions.,Electricity,Electricity Department,Medium,Kadapa,Resolved
+GRV0188,There is an unpleasant smell because waste is not cleared in South Colony.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,In Progress
+GRV0189,The ration shop near the village office in North Street was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Tirupati,Submitted
+GRV0190,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,In Progress
+GRV0191,The government health centre in Railway Colony does not have the prescribed medicines available.,Public Health Services,Public Health Department,High,Kadapa,Submitted
+GRV0192,"I submitted the required documents for a scheme in Village Centre, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Low,Nellore,Under Review
+GRV0193,Residents of North Street are receiving very low water pressure. The issue has continued for three days.,Water Supply,Municipal Water Department,High,Annamayya,In Progress
+GRV0194,The road near the public market in Main Road has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Low,Kadapa,Submitted
+GRV0195,The streetlights in several streets of North Street are not switching on at night.,Electricity,Electricity Department,Low,Annamayya,In Progress
+GRV0196,Drainage water is stagnating near the bus stand in Ward 4. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Submitted
+GRV0197,The ration shop near the community hall in South Colony was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Resolved
+GRV0198,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Submitted
+GRV0199,The government health centre in Ward 12 does not have the prescribed medicines available.,Public Health Services,Public Health Department,Low,Tirupati,In Progress
+GRV0200,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,In Progress
+GRV0201,Residents of Main Road are receiving very low water pressure. The issue has continued for two days.,Water Supply,Municipal Water Department,Medium,Tirupati,In Progress
+GRV0202,The road in Old Town has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Chittoor,Resolved
+GRV0203,The streetlights in several streets of Ward 4 are not switching on at night.,Electricity,Electricity Department,Medium,Chittoor,Under Review
+GRV0204,Drainage water is stagnating near the health centre in Lake Road. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Low,Kadapa,Under Review
+GRV0205,The ration shop near the railway crossing in Railway Colony was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Nellore,In Progress
+GRV0206,My eligible pension payment has not been credited for ten days.,Pension and Financial Assistance,Social Welfare Department,Low,Tirupati,In Progress
+GRV0207,There is a long wait for basic services at the government hospital serving Railway Colony.,Public Health Services,Public Health Department,Medium,Annamayya,Submitted
+GRV0208,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,Resolved
+GRV0209,The public drinking water tap near the water tank in Ward 7 is not working.,Water Supply,Municipal Water Department,Low,Nellore,Resolved
+GRV0210,The road in Ward 7 has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Chittoor,In Progress
+GRV0211,The streetlight near the railway crossing in Ward 7 is not working.,Electricity,Electricity Department,Low,Nellore,Under Review
+GRV0212,Drainage water is stagnating near the bus stand in Market Street. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Low,Annamayya,Under Review
+GRV0213,The ration shop near the bus stand in Village Centre was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Kadapa,Resolved
+GRV0214,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,High,Nellore,In Progress
+GRV0215,The ambulance service did not arrive after a request from Ward 12.,Public Health Services,Public Health Department,Medium,Annamayya,In Progress
+GRV0216,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Low,Kadapa,Resolved
+GRV0217,There has been no water supply in Ward 4 for one week. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Low,Tirupati,Resolved
+GRV0218,A damaged road near the railway crossing in Village Centre is causing traffic problems.,Road and Transport,Public Works and Transport Department,High,Kadapa,Under Review
+GRV0219,A damaged electric pole near the village office in Village Centre needs inspection.,Electricity,Electricity Department,Low,Tirupati,Resolved
+GRV0220,Garbage has not been collected from Main Road for one month.,Sanitation and Waste,Municipal Sanitation Department,Low,Chittoor,Submitted
+GRV0221,The ration shop near the village office in South Colony was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Nellore,Under Review
+GRV0222,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Submitted
+GRV0223,The ambulance service did not arrive after a request from Ward 7.,Public Health Services,Public Health Department,Medium,Kadapa,In Progress
+GRV0224,"I submitted the required documents for a scheme in South Colony, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Low,Chittoor,In Progress
+GRV0225,The public drinking water tap near the water tank in North Street is not working.,Water Supply,Municipal Water Department,Medium,Tirupati,In Progress
+GRV0226,The road in Railway Colony has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Nellore,Submitted
+GRV0227,Our electricity connection in New Extension has had repeated interruptions.,Electricity,Electricity Department,Medium,Chittoor,Under Review
+GRV0228,Drainage water is stagnating near the village office in Main Road. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Low,Chittoor,Under Review
+GRV0229,My ration shop in Lake Road did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Nellore,Submitted
+GRV0230,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Under Review
+GRV0231,There is a long wait for basic services at the government hospital serving Main Road.,Public Health Services,Public Health Department,Medium,Kadapa,In Progress
+GRV0232,My application for a government benefit has been pending for one month.,Government Scheme Access,Government Scheme Facilitation,High,Chittoor,Under Review
+GRV0233,The public drinking water tap near the village office in Main Road is not working.,Water Supply,Municipal Water Department,Medium,Nellore,Resolved
+GRV0234,A damaged road near the public market in Main Road is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Under Review
+GRV0235,The streetlight near the bus stand in Main Road is not working.,Electricity,Electricity Department,Low,Kadapa,In Progress
+GRV0236,The public area in Ward 7 needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,In Progress
+GRV0237,The biometric machine at the ration shop in New Extension is not working.,Public Distribution System,Civil Supplies Department,Low,Chittoor,Resolved
+GRV0238,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Under Review
+GRV0239,The drinking water and sanitation facilities at the health centre in Ward 7 need attention.,Public Health Services,Public Health Department,Low,Tirupati,In Progress
+GRV0240,My application for a government benefit has been pending for one week.,Government Scheme Access,Government Scheme Facilitation,High,Kadapa,Under Review
+GRV0241,Our area in Old Town has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Low,Chittoor,Under Review
+GRV0242,The road in South Colony has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Low,Annamayya,Under Review
+GRV0243,A damaged electric pole near the community hall in Ward 7 needs inspection.,Electricity,Electricity Department,Medium,Nellore,Resolved
+GRV0244,Garbage has not been collected from Ward 7 for two weeks.,Sanitation and Waste,Municipal Sanitation Department,Medium,Nellore,Under Review
+GRV0245,The ration shop near the water tank in Lake Road was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Resolved
+GRV0246,"I submitted my pension application in North Street, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,High,Tirupati,Submitted
+GRV0247,The drinking water and sanitation facilities at the health centre in Old Town need attention.,Public Health Services,Public Health Department,Medium,Annamayya,In Progress
+GRV0248,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Tirupati,In Progress
+GRV0249,Residents of Ward 4 are receiving very low water pressure. The issue has continued for two weeks.,Water Supply,Municipal Water Department,Medium,Chittoor,Resolved
+GRV0250,A damaged road near the bus stand in North Street is causing traffic problems.,Road and Transport,Public Works and Transport Department,Low,Kadapa,Submitted
+GRV0251,A damaged electric pole near the community hall in Green Colony needs inspection.,Electricity,Electricity Department,High,Annamayya,In Progress
+GRV0252,The public area in Railway Colony needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,In Progress
+GRV0253,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Tirupati,In Progress
+GRV0254,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Resolved
+GRV0255,The drinking water and sanitation facilities at the health centre in Market Street need attention.,Public Health Services,Public Health Department,High,Kadapa,Submitted
+GRV0256,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Tirupati,Submitted
+GRV0257,The public drinking water tap near the public market in North Street is not working.,Water Supply,Municipal Water Department,Medium,Kadapa,Under Review
+GRV0258,A damaged road near the village office in Market Street is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Resolved
+GRV0259,A damaged electric pole near the community hall in North Street needs inspection.,Electricity,Electricity Department,Medium,Kadapa,In Progress
+GRV0260,The public area in Main Road needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Low,Nellore,Resolved
+GRV0261,My ration shop in Ward 12 did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Annamayya,In Progress
+GRV0262,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Low,Kadapa,In Progress
+GRV0263,The ambulance service did not arrive after a request from Old Town.,Public Health Services,Public Health Department,Low,Annamayya,Resolved
+GRV0264,"I submitted the required documents for a scheme in North Street, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,High,Tirupati,Under Review
+GRV0265,Our area in New Extension has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Low,Annamayya,Resolved
+GRV0266,The street in Village Centre becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,High,Kadapa,Under Review
+GRV0267,There have been frequent power cuts in Ward 12 for ten days.,Electricity,Electricity Department,Low,Kadapa,Submitted
+GRV0268,Drainage water is stagnating near the health centre in North Street. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Low,Nellore,In Progress
+GRV0269,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Tirupati,Under Review
+GRV0270,"I submitted my pension application in Green Colony, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,In Progress
+GRV0271,The drinking water and sanitation facilities at the health centre in Main Road need attention.,Public Health Services,Public Health Department,Medium,Tirupati,Submitted
+GRV0272,"I submitted the required documents for a scheme in Railway Colony, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,Submitted
+GRV0273,Residents of Market Street are receiving very low water pressure. The issue has continued for ten days.,Water Supply,Municipal Water Department,Medium,Nellore,In Progress
+GRV0274,The street in Main Road becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Chittoor,Resolved
+GRV0275,The streetlights in several streets of Ward 4 are not switching on at night.,Electricity,Electricity Department,Low,Chittoor,Under Review
+GRV0276,Drainage water is stagnating near the main junction in South Colony. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,High,Nellore,In Progress
+GRV0277,My ration shop in Lake Road did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Annamayya,Under Review
+GRV0278,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Under Review
+GRV0279,The primary health centre near the health centre in North Street has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Tirupati,Submitted
+GRV0280,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Nellore,Resolved
+GRV0281,"A water pipeline is leaking near the community hall in North Street, causing water wastage.",Water Supply,Municipal Water Department,High,Nellore,In Progress
+GRV0282,There is no proper bus service connecting Old Town with the nearby town.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Submitted
+GRV0283,There have been frequent power cuts in Ward 12 for ten days.,Electricity,Electricity Department,Medium,Chittoor,In Progress
+GRV0284,The public area in Ward 12 needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,Resolved
+GRV0285,The ration shop near the health centre in Main Road was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Annamayya,Under Review
+GRV0286,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Low,Tirupati,Submitted
+GRV0287,The ambulance service did not arrive after a request from Railway Colony.,Public Health Services,Public Health Department,High,Chittoor,In Progress
+GRV0288,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Kadapa,Resolved
+GRV0289,Our area in Lake Road has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Low,Kadapa,Resolved
+GRV0290,The street in Green Colony becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Low,Kadapa,Resolved
+GRV0291,A damaged electric pole near the community hall in New Extension needs inspection.,Electricity,Electricity Department,Medium,Annamayya,In Progress
+GRV0292,There is an unpleasant smell because waste is not cleared in Market Street.,Sanitation and Waste,Municipal Sanitation Department,Low,Nellore,Under Review
+GRV0293,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Kadapa,In Progress
+GRV0294,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,High,Kadapa,In Progress
+GRV0295,The ambulance service did not arrive after a request from New Extension.,Public Health Services,Public Health Department,Low,Nellore,Resolved
+GRV0296,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Low,Annamayya,Resolved
+GRV0297,"A water pipeline is leaking near the bus stand in Old Town, causing water wastage.",Water Supply,Municipal Water Department,High,Chittoor,In Progress
+GRV0298,The road in Market Street has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,High,Annamayya,In Progress
+GRV0299,The streetlights in several streets of New Extension are not switching on at night.,Electricity,Electricity Department,Medium,Annamayya,Resolved
+GRV0300,Garbage has not been collected from Market Street for one month.,Sanitation and Waste,Municipal Sanitation Department,Low,Kadapa,In Progress
+GRV0301,My ration shop in Village Centre did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Nellore,Under Review
+GRV0302,My eligible pension payment has not been credited for three days.,Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Resolved
+GRV0303,The primary health centre near the main junction in North Street has no doctor available during working hours.,Public Health Services,Public Health Department,Medium,Tirupati,Under Review
+GRV0304,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Chittoor,Resolved
+GRV0305,"A water pipeline is leaking near the village office in Main Road, causing water wastage.",Water Supply,Municipal Water Department,Medium,Chittoor,Under Review
+GRV0306,The road in Market Street has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Chittoor,Resolved
+GRV0307,The streetlights in several streets of Market Street are not switching on at night.,Electricity,Electricity Department,Medium,Annamayya,Resolved
+GRV0308,The public dustbin near the public market in Green Colony is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,In Progress
+GRV0309,The ration shop near the village office in South Colony was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Nellore,In Progress
+GRV0310,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,High,Kadapa,In Progress
+GRV0311,The primary health centre near the community hall in Lake Road has no doctor available during working hours.,Public Health Services,Public Health Department,High,Tirupati,In Progress
+GRV0312,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,In Progress
+GRV0313,"A water pipeline is leaking near the public market in South Colony, causing water wastage.",Water Supply,Municipal Water Department,Low,Nellore,Under Review
+GRV0314,The street in Ward 4 becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Submitted
+GRV0315,Our electricity connection in Market Street has had repeated interruptions.,Electricity,Electricity Department,Medium,Chittoor,Submitted
+GRV0316,The public area in Ward 12 needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,High,Kadapa,Resolved
+GRV0317,The ration shop near the public market in Main Road was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,Submitted
+GRV0318,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Tirupati,Under Review
+GRV0319,The drinking water and sanitation facilities at the health centre in Ward 12 need attention.,Public Health Services,Public Health Department,High,Chittoor,In Progress
+GRV0320,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Annamayya,In Progress
+GRV0321,Our area in North Street has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Chittoor,Resolved
+GRV0322,There is no proper bus service connecting Green Colony with the nearby town.,Road and Transport,Public Works and Transport Department,Low,Kadapa,In Progress
+GRV0323,The streetlight near the health centre in Ward 4 is not working.,Electricity,Electricity Department,Medium,Chittoor,Under Review
+GRV0324,The public area in North Street needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Tirupati,Resolved
+GRV0325,My ration shop in Ward 12 did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Submitted
+GRV0326,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,High,Annamayya,In Progress
+GRV0327,There is a long wait for basic services at the government hospital serving South Colony.,Public Health Services,Public Health Department,Medium,Chittoor,Submitted
+GRV0328,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Nellore,In Progress
+GRV0329,There has been no water supply in North Street for one week. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Medium,Chittoor,Under Review
+GRV0330,A damaged road near the village office in Ward 12 is causing traffic problems.,Road and Transport,Public Works and Transport Department,High,Annamayya,Resolved
+GRV0331,The streetlights in several streets of Old Town are not switching on at night.,Electricity,Electricity Department,High,Chittoor,Submitted
+GRV0332,The public area in Old Town needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Nellore,Submitted
+GRV0333,My ration shop in New Extension did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Under Review
+GRV0334,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Resolved
+GRV0335,The government health centre in New Extension does not have the prescribed medicines available.,Public Health Services,Public Health Department,Medium,Nellore,Resolved
+GRV0336,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Annamayya,Submitted
+GRV0337,Our area in Lake Road has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Low,Tirupati,Submitted
+GRV0338,A damaged road near the government school in Market Street is causing traffic problems.,Road and Transport,Public Works and Transport Department,High,Tirupati,Resolved
+GRV0339,There have been frequent power cuts in Lake Road for three days.,Electricity,Electricity Department,High,Kadapa,In Progress
+GRV0340,There is an unpleasant smell because waste is not cleared in Old Town.,Sanitation and Waste,Municipal Sanitation Department,Low,Nellore,Under Review
+GRV0341,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Chittoor,Under Review
+GRV0342,My eligible pension payment has not been credited for one week.,Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Resolved
+GRV0343,There is a long wait for basic services at the government hospital serving Railway Colony.,Public Health Services,Public Health Department,Medium,Chittoor,In Progress
+GRV0344,My application for a government benefit has been pending for two days.,Government Scheme Access,Government Scheme Facilitation,High,Kadapa,Submitted
+GRV0345,Residents of Green Colony are receiving very low water pressure. The issue has continued for two days.,Water Supply,Municipal Water Department,Medium,Kadapa,Submitted
+GRV0346,The street in South Colony becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Nellore,Under Review
+GRV0347,There have been frequent power cuts in Ward 12 for one week.,Electricity,Electricity Department,Low,Nellore,In Progress
+GRV0348,The public area in Village Centre needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,Under Review
+GRV0349,The biometric machine at the ration shop in Lake Road is not working.,Public Distribution System,Civil Supplies Department,Medium,Nellore,Under Review
+GRV0350,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,High,Kadapa,In Progress
+GRV0351,The drinking water and sanitation facilities at the health centre in Railway Colony need attention.,Public Health Services,Public Health Department,Medium,Nellore,Resolved
+GRV0352,My application for a government benefit has been pending for one month.,Government Scheme Access,Government Scheme Facilitation,Low,Kadapa,Submitted
+GRV0353,"A water pipeline is leaking near the water tank in Railway Colony, causing water wastage.",Water Supply,Municipal Water Department,Medium,Kadapa,Under Review
+GRV0354,There is no proper bus service connecting Green Colony with the nearby town.,Road and Transport,Public Works and Transport Department,Low,Kadapa,In Progress
+GRV0355,There have been frequent power cuts in New Extension for two days.,Electricity,Electricity Department,Medium,Nellore,Submitted
+GRV0356,Garbage has not been collected from Green Colony for three days.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,In Progress
+GRV0357,My ration shop in Green Colony did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Low,Kadapa,Under Review
+GRV0358,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,High,Nellore,In Progress
+GRV0359,The ambulance service did not arrive after a request from Railway Colony.,Public Health Services,Public Health Department,Medium,Annamayya,In Progress
+GRV0360,"I submitted the required documents for a scheme in New Extension, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Low,Kadapa,In Progress
+GRV0361,Residents of Market Street are receiving very low water pressure. The issue has continued for ten days.,Water Supply,Municipal Water Department,Low,Chittoor,Under Review
+GRV0362,The road near the railway crossing in Lake Road has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,In Progress
+GRV0363,The streetlight near the health centre in Green Colony is not working.,Electricity,Electricity Department,Medium,Chittoor,Resolved
+GRV0364,The public area in North Street needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,High,Kadapa,Resolved
+GRV0365,The biometric machine at the ration shop in Ward 12 is not working.,Public Distribution System,Civil Supplies Department,Low,Nellore,Resolved
+GRV0366,"I submitted my pension application in New Extension, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Low,Tirupati,Submitted
+GRV0367,The government health centre in Railway Colony does not have the prescribed medicines available.,Public Health Services,Public Health Department,Low,Chittoor,Submitted
+GRV0368,My application for a government benefit has been pending for one week.,Government Scheme Access,Government Scheme Facilitation,Low,Nellore,Resolved
+GRV0369,Our area in Ward 4 has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Tirupati,Submitted
+GRV0370,The road in South Colony has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,High,Tirupati,Resolved
+GRV0371,The streetlight near the government school in Ward 7 is not working.,Electricity,Electricity Department,Low,Chittoor,In Progress
+GRV0372,Drainage water is stagnating near the water tank in Lake Road. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Resolved
+GRV0373,I have not received the ration entitlement for this month in Green Colony.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,Submitted
+GRV0374,My eligible pension payment has not been credited for ten days.,Pension and Financial Assistance,Social Welfare Department,Medium,Tirupati,Submitted
+GRV0375,The primary health centre near the village office in Ward 7 has no doctor available during working hours.,Public Health Services,Public Health Department,Medium,Annamayya,Submitted
+GRV0376,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,Resolved
+GRV0377,The public drinking water tap near the government school in Ward 4 is not working.,Water Supply,Municipal Water Department,High,Nellore,Submitted
+GRV0378,The street in Market Street becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Submitted
+GRV0379,A damaged electric pole near the main junction in Ward 12 needs inspection.,Electricity,Electricity Department,High,Kadapa,In Progress
+GRV0380,There is an unpleasant smell because waste is not cleared in Main Road.,Sanitation and Waste,Municipal Sanitation Department,Medium,Nellore,In Progress
+GRV0381,My ration shop in Ward 7 did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Annamayya,Resolved
+GRV0382,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Resolved
+GRV0383,The drinking water and sanitation facilities at the health centre in Ward 12 need attention.,Public Health Services,Public Health Department,High,Annamayya,Under Review
+GRV0384,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,Resolved
+GRV0385,The public drinking water tap near the government school in Market Street is not working.,Water Supply,Municipal Water Department,Low,Annamayya,Resolved
+GRV0386,There is no proper bus service connecting Main Road with the nearby town.,Road and Transport,Public Works and Transport Department,Low,Chittoor,Resolved
+GRV0387,Our electricity connection in New Extension has had repeated interruptions.,Electricity,Electricity Department,Medium,Tirupati,Submitted
+GRV0388,Drainage water is stagnating near the government school in New Extension. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,Resolved
+GRV0389,My ration shop in Lake Road did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Nellore,Under Review
+GRV0390,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,In Progress
+GRV0391,The ambulance service did not arrive after a request from Lake Road.,Public Health Services,Public Health Department,Low,Kadapa,In Progress
+GRV0392,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,Resolved
+GRV0393,"A water pipeline is leaking near the main junction in Village Centre, causing water wastage.",Water Supply,Municipal Water Department,Low,Annamayya,Submitted
+GRV0394,A damaged road near the water tank in Market Street is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Under Review
+GRV0395,A damaged electric pole near the main junction in Market Street needs inspection.,Electricity,Electricity Department,Medium,Kadapa,In Progress
+GRV0396,Drainage water is stagnating near the village office in South Colony. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,High,Annamayya,Resolved
+GRV0397,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Low,Nellore,Under Review
+GRV0398,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,High,Tirupati,Resolved
+GRV0399,The primary health centre near the public market in Old Town has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Kadapa,Resolved
+GRV0400,My application for a government benefit has been pending for three days.,Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,Resolved
+GRV0401,Our area in Ward 7 has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Kadapa,Resolved
+GRV0402,The road in Ward 4 has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,High,Nellore,Submitted
+GRV0403,There have been frequent power cuts in Main Road for one month.,Electricity,Electricity Department,Medium,Chittoor,Submitted
+GRV0404,The public area in North Street needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,High,Kadapa,Submitted
+GRV0405,My ration shop in Ward 7 did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Nellore,Under Review
+GRV0406,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,High,Nellore,Under Review
+GRV0407,The ambulance service did not arrive after a request from Ward 4.,Public Health Services,Public Health Department,Medium,Tirupati,Submitted
+GRV0408,My application for a government benefit has been pending for one week.,Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,Resolved
+GRV0409,The public drinking water tap near the government school in Old Town is not working.,Water Supply,Municipal Water Department,Medium,Kadapa,In Progress
+GRV0410,The road near the community hall in Lake Road has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Low,Annamayya,Submitted
+GRV0411,The streetlight near the main junction in South Colony is not working.,Electricity,Electricity Department,Low,Chittoor,In Progress
+GRV0412,The public area in Railway Colony needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,High,Chittoor,Under Review
+GRV0413,The biometric machine at the ration shop in Railway Colony is not working.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Resolved
+GRV0414,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,In Progress
+GRV0415,The government health centre in Village Centre does not have the prescribed medicines available.,Public Health Services,Public Health Department,Low,Annamayya,Under Review
+GRV0416,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,In Progress
+GRV0417,"A water pipeline is leaking near the water tank in Railway Colony, causing water wastage.",Water Supply,Municipal Water Department,Low,Annamayya,Resolved
+GRV0418,The road in Ward 12 has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Chittoor,In Progress
+GRV0419,There have been frequent power cuts in Green Colony for two days.,Electricity,Electricity Department,Low,Chittoor,Resolved
+GRV0420,There is an unpleasant smell because waste is not cleared in Village Centre.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,Resolved
+GRV0421,I have not received the ration entitlement for this month in South Colony.,Public Distribution System,Civil Supplies Department,Low,Annamayya,Under Review
+GRV0422,"I submitted my pension application in Market Street, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Low,Annamayya,Submitted
+GRV0423,The drinking water and sanitation facilities at the health centre in Ward 12 need attention.,Public Health Services,Public Health Department,High,Nellore,Resolved
+GRV0424,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,Resolved
+GRV0425,Residents of Ward 7 are receiving very low water pressure. The issue has continued for three days.,Water Supply,Municipal Water Department,Medium,Annamayya,Under Review
+GRV0426,The road in Lake Road has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Submitted
+GRV0427,The streetlights in several streets of Ward 7 are not switching on at night.,Electricity,Electricity Department,High,Annamayya,Submitted
+GRV0428,There is an unpleasant smell because waste is not cleared in New Extension.,Sanitation and Waste,Municipal Sanitation Department,Low,Chittoor,In Progress
+GRV0429,My ration shop in Old Town did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Tirupati,Resolved
+GRV0430,My eligible pension payment has not been credited for three days.,Pension and Financial Assistance,Social Welfare Department,High,Nellore,In Progress
+GRV0431,There is a long wait for basic services at the government hospital serving North Street.,Public Health Services,Public Health Department,Medium,Chittoor,Under Review
+GRV0432,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Nellore,Under Review
+GRV0433,The public drinking water tap near the public market in South Colony is not working.,Water Supply,Municipal Water Department,Medium,Nellore,Submitted
+GRV0434,The street in Main Road becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,High,Chittoor,Under Review
+GRV0435,The streetlight near the health centre in Ward 12 is not working.,Electricity,Electricity Department,High,Kadapa,Resolved
+GRV0436,The public dustbin near the public market in Village Centre is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Submitted
+GRV0437,My ration shop in Railway Colony did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Annamayya,Resolved
+GRV0438,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Low,Kadapa,In Progress
+GRV0439,The government health centre in Main Road does not have the prescribed medicines available.,Public Health Services,Public Health Department,Low,Kadapa,Under Review
+GRV0440,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Nellore,Under Review
+GRV0441,"A water pipeline is leaking near the health centre in Old Town, causing water wastage.",Water Supply,Municipal Water Department,High,Tirupati,Submitted
+GRV0442,A damaged road near the government school in Ward 4 is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Resolved
+GRV0443,The streetlight near the bus stand in South Colony is not working.,Electricity,Electricity Department,Medium,Annamayya,Submitted
+GRV0444,Drainage water is stagnating near the government school in Lake Road. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,Submitted
+GRV0445,The biometric machine at the ration shop in North Street is not working.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Resolved
+GRV0446,My eligible pension payment has not been credited for two days.,Pension and Financial Assistance,Social Welfare Department,Low,Tirupati,Under Review
+GRV0447,There is a long wait for basic services at the government hospital serving Green Colony.,Public Health Services,Public Health Department,Medium,Tirupati,In Progress
+GRV0448,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Kadapa,Submitted
+GRV0449,There has been no water supply in Ward 7 for one week. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,High,Chittoor,Resolved
+GRV0450,The street in North Street becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Under Review
+GRV0451,Our electricity connection in Market Street has had repeated interruptions.,Electricity,Electricity Department,Medium,Kadapa,Resolved
+GRV0452,The public dustbin near the government school in Ward 7 is overflowing.,Sanitation and Waste,Municipal Sanitation Department,High,Nellore,Resolved
+GRV0453,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Low,Tirupati,Under Review
+GRV0454,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Low,Annamayya,Under Review
+GRV0455,There is a long wait for basic services at the government hospital serving Village Centre.,Public Health Services,Public Health Department,Medium,Annamayya,Submitted
+GRV0456,My application for a government benefit has been pending for two days.,Government Scheme Access,Government Scheme Facilitation,Low,Nellore,Submitted
+GRV0457,"A water pipeline is leaking near the health centre in Ward 4, causing water wastage.",Water Supply,Municipal Water Department,Low,Nellore,Resolved
+GRV0458,There is no proper bus service connecting New Extension with the nearby town.,Road and Transport,Public Works and Transport Department,High,Tirupati,Submitted
+GRV0459,The streetlights in several streets of Ward 7 are not switching on at night.,Electricity,Electricity Department,Low,Tirupati,Resolved
+GRV0460,The public area in Lake Road needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Submitted
+GRV0461,I have not received the ration entitlement for this month in New Extension.,Public Distribution System,Civil Supplies Department,Low,Tirupati,Under Review
+GRV0462,"I submitted my pension application in New Extension, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Tirupati,In Progress
+GRV0463,The drinking water and sanitation facilities at the health centre in South Colony need attention.,Public Health Services,Public Health Department,Low,Kadapa,Submitted
+GRV0464,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,Submitted
+GRV0465,There has been no water supply in South Colony for one month. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Low,Kadapa,In Progress
+GRV0466,The road in New Extension has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Submitted
+GRV0467,There have been frequent power cuts in Market Street for one week.,Electricity,Electricity Department,Medium,Annamayya,Submitted
+GRV0468,There is an unpleasant smell because waste is not cleared in Old Town.,Sanitation and Waste,Municipal Sanitation Department,Low,Nellore,Under Review
+GRV0469,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,High,Tirupati,Under Review
+GRV0470,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Low,Kadapa,In Progress
+GRV0471,The drinking water and sanitation facilities at the health centre in Ward 12 need attention.,Public Health Services,Public Health Department,Medium,Kadapa,Under Review
+GRV0472,"I submitted the required documents for a scheme in Green Colony, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Medium,Tirupati,In Progress
+GRV0473,There has been no water supply in New Extension for three days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Low,Nellore,Submitted
+GRV0474,A damaged road near the village office in Ward 7 is causing traffic problems.,Road and Transport,Public Works and Transport Department,High,Annamayya,In Progress
+GRV0475,There have been frequent power cuts in New Extension for two days.,Electricity,Electricity Department,Medium,Annamayya,In Progress
+GRV0476,The public area in Green Colony needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Under Review
+GRV0477,I have not received the ration entitlement for this month in Main Road.,Public Distribution System,Civil Supplies Department,Low,Kadapa,Submitted
+GRV0478,"I submitted my pension application in New Extension, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,High,Tirupati,In Progress
+GRV0479,The government health centre in Main Road does not have the prescribed medicines available.,Public Health Services,Public Health Department,Medium,Tirupati,Under Review
+GRV0480,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Chittoor,In Progress
+GRV0481,There has been no water supply in Ward 4 for two weeks. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Medium,Annamayya,Resolved
+GRV0482,The road near the government school in Village Centre has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Low,Kadapa,Submitted
+GRV0483,The streetlights in several streets of Village Centre are not switching on at night.,Electricity,Electricity Department,Medium,Chittoor,Under Review
+GRV0484,Drainage water is stagnating near the health centre in Lake Road. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,In Progress
+GRV0485,The biometric machine at the ration shop in Lake Road is not working.,Public Distribution System,Civil Supplies Department,High,Chittoor,Submitted
+GRV0486,"I submitted my pension application in Ward 7, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Kadapa,Submitted
+GRV0487,There is a long wait for basic services at the government hospital serving Market Street.,Public Health Services,Public Health Department,Medium,Annamayya,Submitted
+GRV0488,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Tirupati,Under Review
+GRV0489,The public drinking water tap near the government school in Ward 12 is not working.,Water Supply,Municipal Water Department,Low,Annamayya,Resolved
+GRV0490,The road in Ward 4 has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,High,Chittoor,Submitted
+GRV0491,Our electricity connection in Old Town has had repeated interruptions.,Electricity,Electricity Department,Medium,Tirupati,Resolved
+GRV0492,Garbage has not been collected from Main Road for two days.,Sanitation and Waste,Municipal Sanitation Department,Low,Chittoor,Under Review
+GRV0493,The ration shop near the health centre in Railway Colony was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,In Progress
+GRV0494,My eligible pension payment has not been credited for three days.,Pension and Financial Assistance,Social Welfare Department,High,Kadapa,Under Review
+GRV0495,The government health centre in Main Road does not have the prescribed medicines available.,Public Health Services,Public Health Department,Low,Kadapa,Submitted
+GRV0496,My application for a government benefit has been pending for one month.,Government Scheme Access,Government Scheme Facilitation,Medium,Tirupati,Resolved
+GRV0497,Our area in Ward 12 has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,High,Annamayya,In Progress
+GRV0498,A damaged road near the community hall in Ward 12 is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Chittoor,In Progress
+GRV0499,Our electricity connection in Railway Colony has had repeated interruptions.,Electricity,Electricity Department,Low,Annamayya,Resolved
+GRV0500,The public dustbin near the main junction in Railway Colony is overflowing.,Sanitation and Waste,Municipal Sanitation Department,High,Nellore,Under Review
+GRV0501,I have not received the ration entitlement for this month in Main Road.,Public Distribution System,Civil Supplies Department,High,Annamayya,Resolved
+GRV0502,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,High,Nellore,In Progress
+GRV0503,The drinking water and sanitation facilities at the health centre in Lake Road need attention.,Public Health Services,Public Health Department,Medium,Chittoor,Submitted
+GRV0504,"I submitted the required documents for a scheme in Ward 4, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Medium,Nellore,Under Review
+GRV0505,Residents of Ward 7 are receiving very low water pressure. The issue has continued for one month.,Water Supply,Municipal Water Department,Low,Nellore,Submitted
+GRV0506,The street in Village Centre becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,High,Chittoor,Under Review
+GRV0507,The streetlight near the health centre in Village Centre is not working.,Electricity,Electricity Department,Medium,Nellore,Submitted
+GRV0508,Drainage water is stagnating near the bus stand in Village Centre. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,High,Kadapa,In Progress
+GRV0509,The ration shop near the community hall in Old Town was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Nellore,Under Review
+GRV0510,My eligible pension payment has not been credited for two days.,Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Under Review
+GRV0511,The primary health centre near the bus stand in Market Street has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Chittoor,Under Review
+GRV0512,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,Submitted
+GRV0513,The public drinking water tap near the health centre in Lake Road is not working.,Water Supply,Municipal Water Department,High,Kadapa,Resolved
+GRV0514,There is no proper bus service connecting Ward 12 with the nearby town.,Road and Transport,Public Works and Transport Department,High,Nellore,In Progress
+GRV0515,The streetlight near the bus stand in North Street is not working.,Electricity,Electricity Department,Medium,Annamayya,Under Review
+GRV0516,The public dustbin near the community hall in South Colony is overflowing.,Sanitation and Waste,Municipal Sanitation Department,High,Kadapa,Submitted
+GRV0517,The ration shop near the health centre in Village Centre was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Nellore,Submitted
+GRV0518,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Low,Annamayya,In Progress
+GRV0519,The primary health centre near the government school in North Street has no doctor available during working hours.,Public Health Services,Public Health Department,Medium,Annamayya,Resolved
+GRV0520,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Annamayya,In Progress
+GRV0521,There has been no water supply in South Colony for two days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Medium,Kadapa,Under Review
+GRV0522,A damaged road near the water tank in Old Town is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Resolved
+GRV0523,The streetlights in several streets of North Street are not switching on at night.,Electricity,Electricity Department,Medium,Tirupati,In Progress
+GRV0524,Garbage has not been collected from Market Street for two days.,Sanitation and Waste,Municipal Sanitation Department,Low,Chittoor,Resolved
+GRV0525,The ration shop near the government school in South Colony was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,High,Tirupati,In Progress
+GRV0526,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Low,Chittoor,Resolved
+GRV0527,The primary health centre near the government school in Ward 4 has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Chittoor,Resolved
+GRV0528,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Medium,Annamayya,Under Review
+GRV0529,There has been no water supply in Ward 4 for two weeks. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Medium,Kadapa,Under Review
+GRV0530,The road near the community hall in Market Street has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Low,Nellore,Resolved
+GRV0531,The streetlight near the community hall in Ward 7 is not working.,Electricity,Electricity Department,Low,Annamayya,Submitted
+GRV0532,There is an unpleasant smell because waste is not cleared in Ward 7.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,Submitted
+GRV0533,I have not received the ration entitlement for this month in Railway Colony.,Public Distribution System,Civil Supplies Department,High,Annamayya,Under Review
+GRV0534,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,In Progress
+GRV0535,There is a long wait for basic services at the government hospital serving Ward 4.,Public Health Services,Public Health Department,Medium,Tirupati,In Progress
+GRV0536,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Low,Kadapa,Resolved
+GRV0537,"A water pipeline is leaking near the village office in North Street, causing water wastage.",Water Supply,Municipal Water Department,High,Kadapa,In Progress
+GRV0538,The road near the community hall in Railway Colony has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Nellore,Under Review
+GRV0539,There have been frequent power cuts in Main Road for three days.,Electricity,Electricity Department,High,Chittoor,Under Review
+GRV0540,The public dustbin near the community hall in Ward 12 is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Low,Kadapa,Under Review
+GRV0541,The ration shop near the public market in Village Centre was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,High,Tirupati,Submitted
+GRV0542,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Annamayya,Resolved
+GRV0543,The government health centre in Main Road does not have the prescribed medicines available.,Public Health Services,Public Health Department,Low,Chittoor,Under Review
+GRV0544,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Medium,Tirupati,In Progress
+GRV0545,"A water pipeline is leaking near the water tank in Market Street, causing water wastage.",Water Supply,Municipal Water Department,Medium,Kadapa,Resolved
+GRV0546,The road near the public market in Ward 12 has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Low,Nellore,Resolved
+GRV0547,There have been frequent power cuts in Railway Colony for one month.,Electricity,Electricity Department,Low,Kadapa,In Progress
+GRV0548,Drainage water is stagnating near the health centre in Ward 4. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Submitted
+GRV0549,The ration shop near the public market in Ward 12 was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Annamayya,In Progress
+GRV0550,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Kadapa,Resolved
+GRV0551,There is a long wait for basic services at the government hospital serving Market Street.,Public Health Services,Public Health Department,High,Tirupati,In Progress
+GRV0552,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Tirupati,Under Review
+GRV0553,Residents of Green Colony are receiving very low water pressure. The issue has continued for three days.,Water Supply,Municipal Water Department,Low,Tirupati,In Progress
+GRV0554,The street in Lake Road becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Submitted
+GRV0555,The streetlight near the village office in Market Street is not working.,Electricity,Electricity Department,Medium,Kadapa,In Progress
+GRV0556,Drainage water is stagnating near the public market in Ward 12. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,High,Tirupati,In Progress
+GRV0557,My ration shop in Railway Colony did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Chittoor,Under Review
+GRV0558,"I submitted my pension application in North Street, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Submitted
+GRV0559,The government health centre in Old Town does not have the prescribed medicines available.,Public Health Services,Public Health Department,Low,Tirupati,Under Review
+GRV0560,"I submitted the required documents for a scheme in Village Centre, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,High,Annamayya,Resolved
+GRV0561,Our area in Market Street has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Low,Annamayya,Resolved
+GRV0562,The road in Ward 7 has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,High,Annamayya,In Progress
+GRV0563,A damaged electric pole near the government school in North Street needs inspection.,Electricity,Electricity Department,Low,Annamayya,In Progress
+GRV0564,Drainage water is stagnating near the public market in Lake Road. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Low,Chittoor,Submitted
+GRV0565,I have not received the ration entitlement for this month in Railway Colony.,Public Distribution System,Civil Supplies Department,Low,Tirupati,Resolved
+GRV0566,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Medium,Tirupati,Under Review
+GRV0567,The ambulance service did not arrive after a request from South Colony.,Public Health Services,Public Health Department,Medium,Kadapa,In Progress
+GRV0568,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Chittoor,In Progress
+GRV0569,There has been no water supply in Old Town for one month. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Medium,Nellore,Under Review
+GRV0570,There is no proper bus service connecting North Street with the nearby town.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Resolved
+GRV0571,A damaged electric pole near the public market in Market Street needs inspection.,Electricity,Electricity Department,Medium,Tirupati,Resolved
+GRV0572,Garbage has not been collected from North Street for ten days.,Sanitation and Waste,Municipal Sanitation Department,High,Nellore,Submitted
+GRV0573,The biometric machine at the ration shop in New Extension is not working.,Public Distribution System,Civil Supplies Department,Low,Chittoor,Under Review
+GRV0574,"I submitted my pension application in Market Street, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,High,Kadapa,Under Review
+GRV0575,The ambulance service did not arrive after a request from South Colony.,Public Health Services,Public Health Department,Medium,Chittoor,In Progress
+GRV0576,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Chittoor,Under Review
+GRV0577,Our area in Main Road has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Kadapa,Resolved
+GRV0578,A damaged road near the water tank in Old Town is causing traffic problems.,Road and Transport,Public Works and Transport Department,Low,Chittoor,In Progress
+GRV0579,There have been frequent power cuts in Market Street for three days.,Electricity,Electricity Department,Low,Tirupati,Under Review
+GRV0580,The public dustbin near the health centre in South Colony is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Low,Kadapa,In Progress
+GRV0581,The ration shop near the community hall in Ward 7 was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,High,Kadapa,In Progress
+GRV0582,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,High,Kadapa,In Progress
+GRV0583,The primary health centre near the water tank in Ward 12 has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Chittoor,Under Review
+GRV0584,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Tirupati,Resolved
+GRV0585,The public drinking water tap near the railway crossing in Main Road is not working.,Water Supply,Municipal Water Department,Low,Tirupati,Submitted
+GRV0586,The road near the government school in Ward 4 has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,In Progress
+GRV0587,Our electricity connection in South Colony has had repeated interruptions.,Electricity,Electricity Department,Medium,Tirupati,In Progress
+GRV0588,There is an unpleasant smell because waste is not cleared in North Street.,Sanitation and Waste,Municipal Sanitation Department,Medium,Nellore,Under Review
+GRV0589,The biometric machine at the ration shop in Ward 7 is not working.,Public Distribution System,Civil Supplies Department,Medium,Annamayya,Submitted
+GRV0590,My eligible pension payment has not been credited for two weeks.,Pension and Financial Assistance,Social Welfare Department,Low,Annamayya,Under Review
+GRV0591,The ambulance service did not arrive after a request from South Colony.,Public Health Services,Public Health Department,Low,Nellore,Resolved
+GRV0592,My application for a government benefit has been pending for one week.,Government Scheme Access,Government Scheme Facilitation,Low,Tirupati,Submitted
+GRV0593,There has been no water supply in Village Centre for three days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,High,Nellore,Submitted
+GRV0594,The road near the main junction in Lake Road has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,High,Annamayya,In Progress
+GRV0595,Our electricity connection in Ward 4 has had repeated interruptions.,Electricity,Electricity Department,High,Annamayya,In Progress
+GRV0596,Drainage water is stagnating near the government school in Railway Colony. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,High,Tirupati,Submitted
+GRV0597,The ration shop near the bus stand in North Street was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Kadapa,In Progress
+GRV0598,My eligible pension payment has not been credited for three days.,Pension and Financial Assistance,Social Welfare Department,Low,Kadapa,Resolved
+GRV0599,The ambulance service did not arrive after a request from Railway Colony.,Public Health Services,Public Health Department,Medium,Chittoor,Submitted
+GRV0600,My application for a government benefit has been pending for three days.,Government Scheme Access,Government Scheme Facilitation,Low,Nellore,Resolved
+GRV0601,"A water pipeline is leaking near the village office in North Street, causing water wastage.",Water Supply,Municipal Water Department,Medium,Annamayya,Submitted
+GRV0602,The street in Old Town becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,High,Kadapa,Submitted
+GRV0603,There have been frequent power cuts in Lake Road for two days.,Electricity,Electricity Department,Medium,Nellore,Under Review
+GRV0604,Drainage water is stagnating near the railway crossing in New Extension. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Tirupati,Resolved
+GRV0605,The ration shop near the health centre in Old Town was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Kadapa,Under Review
+GRV0606,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Resolved
+GRV0607,The drinking water and sanitation facilities at the health centre in Ward 12 need attention.,Public Health Services,Public Health Department,Medium,Annamayya,In Progress
+GRV0608,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,Under Review
+GRV0609,There has been no water supply in Old Town for two weeks. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Medium,Kadapa,Resolved
+GRV0610,There is no proper bus service connecting Ward 7 with the nearby town.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Resolved
+GRV0611,Our electricity connection in Ward 4 has had repeated interruptions.,Electricity,Electricity Department,Low,Tirupati,In Progress
+GRV0612,The public area in New Extension needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,In Progress
+GRV0613,My ration shop in Green Colony did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Nellore,Resolved
+GRV0614,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Low,Chittoor,Submitted
+GRV0615,The ambulance service did not arrive after a request from Market Street.,Public Health Services,Public Health Department,Medium,Tirupati,Submitted
+GRV0616,My application for a government benefit has been pending for one month.,Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,Submitted
+GRV0617,The public drinking water tap near the main junction in Village Centre is not working.,Water Supply,Municipal Water Department,Low,Kadapa,Under Review
+GRV0618,A damaged road near the main junction in Main Road is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Submitted
+GRV0619,The streetlights in several streets of Ward 7 are not switching on at night.,Electricity,Electricity Department,Medium,Nellore,Under Review
+GRV0620,There is an unpleasant smell because waste is not cleared in Ward 4.,Sanitation and Waste,Municipal Sanitation Department,Low,Kadapa,Resolved
+GRV0621,I have not received the ration entitlement for this month in Main Road.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Submitted
+GRV0622,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,High,Kadapa,Under Review
+GRV0623,The ambulance service did not arrive after a request from Railway Colony.,Public Health Services,Public Health Department,Medium,Chittoor,Under Review
+GRV0624,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,In Progress
+GRV0625,"A water pipeline is leaking near the main junction in North Street, causing water wastage.",Water Supply,Municipal Water Department,Low,Annamayya,In Progress
+GRV0626,The street in South Colony becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Submitted
+GRV0627,A damaged electric pole near the village office in New Extension needs inspection.,Electricity,Electricity Department,Medium,Kadapa,In Progress
+GRV0628,There is an unpleasant smell because waste is not cleared in Main Road.,Sanitation and Waste,Municipal Sanitation Department,Low,Kadapa,Under Review
+GRV0629,My ration shop in North Street did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,In Progress
+GRV0630,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,High,Chittoor,Submitted
+GRV0631,The ambulance service did not arrive after a request from Old Town.,Public Health Services,Public Health Department,High,Nellore,Under Review
+GRV0632,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Annamayya,Submitted
+GRV0633,Our area in Railway Colony has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Nellore,Submitted
+GRV0634,The road near the public market in South Colony has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Under Review
+GRV0635,A damaged electric pole near the railway crossing in Main Road needs inspection.,Electricity,Electricity Department,Medium,Chittoor,In Progress
+GRV0636,There is an unpleasant smell because waste is not cleared in Ward 12.,Sanitation and Waste,Municipal Sanitation Department,High,Nellore,Submitted
+GRV0637,The biometric machine at the ration shop in Ward 4 is not working.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Under Review
+GRV0638,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Submitted
+GRV0639,The primary health centre near the community hall in Market Street has no doctor available during working hours.,Public Health Services,Public Health Department,Medium,Annamayya,Resolved
+GRV0640,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,High,Annamayya,Under Review
+GRV0641,Residents of New Extension are receiving very low water pressure. The issue has continued for two weeks.,Water Supply,Municipal Water Department,Low,Nellore,Resolved
+GRV0642,The road near the main junction in Market Street has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,In Progress
+GRV0643,A damaged electric pole near the railway crossing in Green Colony needs inspection.,Electricity,Electricity Department,High,Tirupati,Submitted
+GRV0644,Drainage water is stagnating near the main junction in Old Town. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Nellore,Under Review
+GRV0645,My ration shop in North Street did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,High,Tirupati,Resolved
+GRV0646,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,High,Annamayya,Resolved
+GRV0647,The drinking water and sanitation facilities at the health centre in Ward 4 need attention.,Public Health Services,Public Health Department,Low,Nellore,Submitted
+GRV0648,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Tirupati,Under Review
+GRV0649,Residents of North Street are receiving very low water pressure. The issue has continued for two days.,Water Supply,Municipal Water Department,Low,Kadapa,Submitted
+GRV0650,The street in Ward 4 becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Submitted
+GRV0651,There have been frequent power cuts in Ward 12 for two weeks.,Electricity,Electricity Department,Low,Chittoor,In Progress
+GRV0652,There is an unpleasant smell because waste is not cleared in Railway Colony.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,Submitted
+GRV0653,The biometric machine at the ration shop in North Street is not working.,Public Distribution System,Civil Supplies Department,Low,Nellore,Submitted
+GRV0654,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,High,Tirupati,In Progress
+GRV0655,The ambulance service did not arrive after a request from Village Centre.,Public Health Services,Public Health Department,High,Kadapa,Resolved
+GRV0656,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Low,Chittoor,Under Review
+GRV0657,Our area in Main Road has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,High,Chittoor,In Progress
+GRV0658,There is no proper bus service connecting Ward 4 with the nearby town.,Road and Transport,Public Works and Transport Department,Low,Tirupati,Submitted
+GRV0659,The streetlights in several streets of Village Centre are not switching on at night.,Electricity,Electricity Department,Medium,Tirupati,In Progress
+GRV0660,The public dustbin near the health centre in South Colony is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Medium,Nellore,Under Review
+GRV0661,The ration shop near the main junction in Ward 12 was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,High,Chittoor,Submitted
+GRV0662,"I submitted my pension application in North Street, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Submitted
+GRV0663,The ambulance service did not arrive after a request from North Street.,Public Health Services,Public Health Department,Low,Nellore,Resolved
+GRV0664,"I submitted the required documents for a scheme in Market Street, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Medium,Tirupati,In Progress
+GRV0665,"A water pipeline is leaking near the main junction in Ward 7, causing water wastage.",Water Supply,Municipal Water Department,Medium,Annamayya,In Progress
+GRV0666,The road in Ward 12 has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,High,Chittoor,Submitted
+GRV0667,A damaged electric pole near the main junction in Green Colony needs inspection.,Electricity,Electricity Department,Medium,Kadapa,In Progress
+GRV0668,Drainage water is stagnating near the health centre in Ward 12. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,In Progress
+GRV0669,The biometric machine at the ration shop in New Extension is not working.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,In Progress
+GRV0670,"I submitted my pension application in New Extension, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Tirupati,Submitted
+GRV0671,The government health centre in New Extension does not have the prescribed medicines available.,Public Health Services,Public Health Department,Medium,Nellore,Under Review
+GRV0672,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,Resolved
+GRV0673,Residents of Market Street are receiving very low water pressure. The issue has continued for three days.,Water Supply,Municipal Water Department,High,Nellore,In Progress
+GRV0674,The street in Old Town becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Low,Annamayya,Submitted
+GRV0675,The streetlight near the bus stand in Main Road is not working.,Electricity,Electricity Department,Low,Chittoor,Under Review
+GRV0676,The public area in Village Centre needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,Submitted
+GRV0677,The ration shop near the village office in Main Road was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Annamayya,Under Review
+GRV0678,My eligible pension payment has not been credited for two weeks.,Pension and Financial Assistance,Social Welfare Department,High,Annamayya,Resolved
+GRV0679,The drinking water and sanitation facilities at the health centre in Old Town need attention.,Public Health Services,Public Health Department,High,Annamayya,Submitted
+GRV0680,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Medium,Nellore,Under Review
+GRV0681,Our area in North Street has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Tirupati,In Progress
+GRV0682,A damaged road near the railway crossing in Green Colony is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Resolved
+GRV0683,Our electricity connection in Village Centre has had repeated interruptions.,Electricity,Electricity Department,High,Kadapa,Under Review
+GRV0684,The public dustbin near the railway crossing in Ward 7 is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,Under Review
+GRV0685,The ration shop near the government school in Market Street was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Low,Annamayya,Submitted
+GRV0686,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Low,Chittoor,Resolved
+GRV0687,The government health centre in Green Colony does not have the prescribed medicines available.,Public Health Services,Public Health Department,Medium,Chittoor,Under Review
+GRV0688,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Low,Chittoor,Resolved
+GRV0689,"A water pipeline is leaking near the community hall in Village Centre, causing water wastage.",Water Supply,Municipal Water Department,Medium,Annamayya,Submitted
+GRV0690,The street in Old Town becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Low,Kadapa,Under Review
+GRV0691,The streetlights in several streets of Main Road are not switching on at night.,Electricity,Electricity Department,Medium,Annamayya,Under Review
+GRV0692,Drainage water is stagnating near the government school in Old Town. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Chittoor,Submitted
+GRV0693,My ration shop in Green Colony did not provide the full quantity of food grains.,Public Distribution System,Civil Supplies Department,Medium,Chittoor,Submitted
+GRV0694,"I submitted my pension application in Old Town, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Tirupati,Submitted
+GRV0695,The drinking water and sanitation facilities at the health centre in North Street need attention.,Public Health Services,Public Health Department,Medium,Tirupati,Resolved
+GRV0696,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,Under Review
+GRV0697,Our area in Main Road has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Nellore,Submitted
+GRV0698,A damaged road near the public market in Ward 12 is causing traffic problems.,Road and Transport,Public Works and Transport Department,High,Tirupati,In Progress
+GRV0699,The streetlights in several streets of New Extension are not switching on at night.,Electricity,Electricity Department,Low,Tirupati,Submitted
+GRV0700,The public area in Ward 4 needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Low,Annamayya,Resolved
+GRV0701,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Annamayya,In Progress
+GRV0702,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Kadapa,Under Review
+GRV0703,The drinking water and sanitation facilities at the health centre in New Extension need attention.,Public Health Services,Public Health Department,Low,Nellore,Resolved
+GRV0704,"I submitted the required documents for a scheme in Lake Road, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Medium,Chittoor,Submitted
+GRV0705,Residents of Old Town are receiving very low water pressure. The issue has continued for two days.,Water Supply,Municipal Water Department,Low,Kadapa,In Progress
+GRV0706,The road in Village Centre has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Medium,Tirupati,Submitted
+GRV0707,The streetlight near the water tank in Old Town is not working.,Electricity,Electricity Department,Low,Chittoor,In Progress
+GRV0708,Garbage has not been collected from Village Centre for one month.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,In Progress
+GRV0709,I have not received the ration entitlement for this month in Ward 4.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,Under Review
+GRV0710,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,High,Nellore,Under Review
+GRV0711,There is a long wait for basic services at the government hospital serving Ward 12.,Public Health Services,Public Health Department,Low,Tirupati,Under Review
+GRV0712,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,Under Review
+GRV0713,"A water pipeline is leaking near the government school in Ward 4, causing water wastage.",Water Supply,Municipal Water Department,Medium,Nellore,In Progress
+GRV0714,There is no proper bus service connecting Lake Road with the nearby town.,Road and Transport,Public Works and Transport Department,High,Kadapa,Resolved
+GRV0715,The streetlights in several streets of Ward 4 are not switching on at night.,Electricity,Electricity Department,Medium,Tirupati,Submitted
+GRV0716,The public area in Lake Road needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,High,Annamayya,In Progress
+GRV0717,The biometric machine at the ration shop in Railway Colony is not working.,Public Distribution System,Civil Supplies Department,High,Kadapa,Resolved
+GRV0718,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Medium,Kadapa,Under Review
+GRV0719,The primary health centre near the health centre in Main Road has no doctor available during working hours.,Public Health Services,Public Health Department,High,Nellore,Submitted
+GRV0720,"I submitted the required documents for a scheme in Green Colony, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Medium,Annamayya,Submitted
+GRV0721,"A water pipeline is leaking near the village office in Ward 12, causing water wastage.",Water Supply,Municipal Water Department,Medium,Nellore,In Progress
+GRV0722,The street in South Colony becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Chittoor,Under Review
+GRV0723,A damaged electric pole near the main junction in Green Colony needs inspection.,Electricity,Electricity Department,High,Nellore,In Progress
+GRV0724,The public dustbin near the government school in Main Road is overflowing.,Sanitation and Waste,Municipal Sanitation Department,High,Kadapa,Submitted
+GRV0725,I have not received the ration entitlement for this month in Ward 4.,Public Distribution System,Civil Supplies Department,Medium,Kadapa,In Progress
+GRV0726,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Nellore,Under Review
+GRV0727,The government health centre in New Extension does not have the prescribed medicines available.,Public Health Services,Public Health Department,High,Tirupati,In Progress
+GRV0728,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,High,Nellore,Resolved
+GRV0729,The public drinking water tap near the community hall in South Colony is not working.,Water Supply,Municipal Water Department,Medium,Kadapa,Submitted
+GRV0730,There is no proper bus service connecting Market Street with the nearby town.,Road and Transport,Public Works and Transport Department,Medium,Chittoor,In Progress
+GRV0731,Our electricity connection in Village Centre has had repeated interruptions.,Electricity,Electricity Department,Low,Kadapa,Under Review
+GRV0732,There is an unpleasant smell because waste is not cleared in South Colony.,Sanitation and Waste,Municipal Sanitation Department,High,Annamayya,Resolved
+GRV0733,The ration shop near the bus stand in Village Centre was closed during its listed working hours.,Public Distribution System,Civil Supplies Department,Medium,Tirupati,In Progress
+GRV0734,"I submitted my pension application in New Extension, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Low,Chittoor,Resolved
+GRV0735,The government health centre in Ward 12 does not have the prescribed medicines available.,Public Health Services,Public Health Department,Low,Nellore,In Progress
+GRV0736,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,High,Tirupati,Resolved
+GRV0737,There has been no water supply in South Colony for two days. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,Low,Annamayya,Resolved
+GRV0738,The road near the health centre in Old Town has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Nellore,In Progress
+GRV0739,A damaged electric pole near the water tank in Ward 4 needs inspection.,Electricity,Electricity Department,Medium,Nellore,Under Review
+GRV0740,The public area in Village Centre needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,High,Annamayya,In Progress
+GRV0741,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,High,Kadapa,Submitted
+GRV0742,I need help correcting my bank details for the government pension.,Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Under Review
+GRV0743,The ambulance service did not arrive after a request from Railway Colony.,Public Health Services,Public Health Department,Low,Annamayya,Under Review
+GRV0744,"I submitted the required documents for a scheme in Market Street, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,In Progress
+GRV0745,Our area in Main Road has irregular water supply and households are facing difficulty.,Water Supply,Municipal Water Department,Medium,Kadapa,Resolved
+GRV0746,The street in Ward 12 becomes difficult to use because the road surface is damaged.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Submitted
+GRV0747,The streetlight near the water tank in Ward 12 is not working.,Electricity,Electricity Department,Low,Kadapa,Submitted
+GRV0748,Garbage has not been collected from Main Road for two weeks.,Sanitation and Waste,Municipal Sanitation Department,High,Tirupati,Submitted
+GRV0749,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Kadapa,In Progress
+GRV0750,"I submitted my pension application in Green Colony, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Under Review
+GRV0751,The government health centre in Ward 4 does not have the prescribed medicines available.,Public Health Services,Public Health Department,High,Kadapa,In Progress
+GRV0752,Please explain how to check the status of my government scheme application.,Government Scheme Access,Government Scheme Facilitation,Medium,Nellore,Resolved
+GRV0753,"A water pipeline is leaking near the railway crossing in Railway Colony, causing water wastage.",Water Supply,Municipal Water Department,Medium,Annamayya,In Progress
+GRV0754,A damaged road near the main junction in New Extension is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Annamayya,Resolved
+GRV0755,A damaged electric pole near the public market in Ward 12 needs inspection.,Electricity,Electricity Department,Low,Chittoor,In Progress
+GRV0756,Drainage water is stagnating near the railway crossing in Old Town. Please clean the area.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Resolved
+GRV0757,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Tirupati,In Progress
+GRV0758,"I submitted my pension application in Railway Colony, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Medium,Chittoor,Resolved
+GRV0759,The drinking water and sanitation facilities at the health centre in Green Colony need attention.,Public Health Services,Public Health Department,Medium,Chittoor,In Progress
+GRV0760,"I submitted the required documents for a scheme in North Street, but the application shows incomplete.",Government Scheme Access,Government Scheme Facilitation,Medium,Tirupati,Under Review
+GRV0761,Residents of Lake Road are receiving very low water pressure. The issue has continued for one month.,Water Supply,Municipal Water Department,Medium,Kadapa,In Progress
+GRV0762,The road in Old Town has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,Low,Tirupati,Submitted
+GRV0763,The streetlight near the public market in Ward 7 is not working.,Electricity,Electricity Department,Low,Kadapa,Submitted
+GRV0764,The public dustbin near the bus stand in Ward 7 is overflowing.,Sanitation and Waste,Municipal Sanitation Department,Medium,Annamayya,Resolved
+GRV0765,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Tirupati,In Progress
+GRV0766,My eligible pension payment has not been credited for two days.,Pension and Financial Assistance,Social Welfare Department,Medium,Kadapa,Submitted
+GRV0767,There is a long wait for basic services at the government hospital serving Old Town.,Public Health Services,Public Health Department,High,Annamayya,Resolved
+GRV0768,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,High,Kadapa,Under Review
+GRV0769,There has been no water supply in Green Colony for one month. Please arrange a water tanker or restore the supply.,Water Supply,Municipal Water Department,High,Nellore,Under Review
+GRV0770,A damaged road near the public market in Railway Colony is causing traffic problems.,Road and Transport,Public Works and Transport Department,Low,Tirupati,Submitted
+GRV0771,A damaged electric pole near the public market in Old Town needs inspection.,Electricity,Electricity Department,Medium,Tirupati,Under Review
+GRV0772,Garbage has not been collected from Green Colony for one week.,Sanitation and Waste,Municipal Sanitation Department,Low,Annamayya,Submitted
+GRV0773,The biometric machine at the ration shop in Main Road is not working.,Public Distribution System,Civil Supplies Department,High,Nellore,Resolved
+GRV0774,My financial assistance application is pending even though I submitted the documents.,Pension and Financial Assistance,Social Welfare Department,Low,Kadapa,Submitted
+GRV0775,There is a long wait for basic services at the government hospital serving Market Street.,Public Health Services,Public Health Department,Medium,Chittoor,Submitted
+GRV0776,My application for a government benefit has been pending for one week.,Government Scheme Access,Government Scheme Facilitation,High,Annamayya,Resolved
+GRV0777,Residents of Ward 4 are receiving very low water pressure. The issue has continued for one week.,Water Supply,Municipal Water Department,Medium,Annamayya,Submitted
+GRV0778,A damaged road near the village office in South Colony is causing traffic problems.,Road and Transport,Public Works and Transport Department,Medium,Kadapa,Under Review
+GRV0779,The streetlights in several streets of Ward 12 are not switching on at night.,Electricity,Electricity Department,Medium,Kadapa,In Progress
+GRV0780,The public area in New Extension needs cleaning and regular waste collection.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,In Progress
+GRV0781,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Low,Nellore,Resolved
+GRV0782,"I submitted my pension application in Ward 4, but there is no status update.",Pension and Financial Assistance,Social Welfare Department,Low,Tirupati,Resolved
+GRV0783,The primary health centre near the village office in New Extension has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Annamayya,In Progress
+GRV0784,I did not receive information about a government scheme that may apply to my family.,Government Scheme Access,Government Scheme Facilitation,Low,Tirupati,Submitted
+GRV0785,Residents of Ward 12 are receiving very low water pressure. The issue has continued for three days.,Water Supply,Municipal Water Department,Low,Chittoor,Submitted
+GRV0786,The road near the water tank in Village Centre has many potholes and needs repair.,Road and Transport,Public Works and Transport Department,Medium,Nellore,In Progress
+GRV0787,There have been frequent power cuts in Market Street for two weeks.,Electricity,Electricity Department,Medium,Tirupati,Under Review
+GRV0788,There is an unpleasant smell because waste is not cleared in Ward 7.,Sanitation and Waste,Municipal Sanitation Department,Low,Nellore,Resolved
+GRV0789,"My ration card details are not updated, and I need help correcting them.",Public Distribution System,Civil Supplies Department,Medium,Tirupati,Submitted
+GRV0790,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Low,Chittoor,Resolved
+GRV0791,The primary health centre near the railway crossing in Green Colony has no doctor available during working hours.,Public Health Services,Public Health Department,Low,Chittoor,Resolved
+GRV0792,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Medium,Kadapa,Submitted
+GRV0793,Residents of Main Road are receiving very low water pressure. The issue has continued for two weeks.,Water Supply,Municipal Water Department,Medium,Annamayya,Under Review
+GRV0794,The road in Village Centre has not been repaired after underground work.,Road and Transport,Public Works and Transport Department,High,Nellore,In Progress
+GRV0795,A damaged electric pole near the water tank in Railway Colony needs inspection.,Electricity,Electricity Department,Medium,Chittoor,Under Review
+GRV0796,There is an unpleasant smell because waste is not cleared in Main Road.,Sanitation and Waste,Municipal Sanitation Department,Medium,Kadapa,Resolved
+GRV0797,The biometric machine at the ration shop in Ward 4 is not working.,Public Distribution System,Civil Supplies Department,Medium,Nellore,Under Review
+GRV0798,The amount credited under my pension is incorrect and needs verification.,Pension and Financial Assistance,Social Welfare Department,Low,Annamayya,Submitted
+GRV0799,The ambulance service did not arrive after a request from New Extension.,Public Health Services,Public Health Department,Medium,Nellore,Under Review
+GRV0800,I may be eligible for a government scheme but cannot find clear application instructions.,Government Scheme Access,Government Scheme Facilitation,Low,Annamayya,In Progress
