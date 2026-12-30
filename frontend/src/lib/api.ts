@@ -1,7 +1,7 @@
 const API_BASE =
   process.env.NEXT_PUBLIC_API_URL ||
   (typeof window !== "undefined" && window.location.hostname === "localhost"
-    ? "http://localhost:8000"
+    ? "http://localhost:8001"
     : "");
 
 export async function fetchApi<T>(path: string, options?: RequestInit): Promise<T> {

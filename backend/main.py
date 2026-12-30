@@ -35,7 +35,7 @@ app = FastAPI(
 )
 
 app.add_middleware(GZipMiddleware, minimum_size=500)
-origins = os.environ.get("CORS_ORIGINS", "http://localhost:3000").split(",")
+origins = os.environ.get("CORS_ORIGINS", "http://localhost:8000").split(",")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins + ["*"],
