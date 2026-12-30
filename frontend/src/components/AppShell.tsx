@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { getApiUrl } from "@/lib/api";
 import { usePathname, useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import {
@@ -77,7 +78,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Top Banner */}
       <header className="sticky top-0 z-40 bg-white text-[#172b22] border-b border-[#e1eae3] shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          <a href={`${process.env.NEXT_PUBLIC_API_URL || ""}/#schemes`} className="flex items-center gap-2.5 font-bold text-lg tracking-tight">
+          <a href={getApiUrl("/#schemes")} className="flex items-center gap-2.5 font-bold text-lg tracking-tight">
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-teal-500 to-cyan-400 flex items-center justify-center text-navy-950">
               <Shield className="w-5 h-5" />
             </div>
