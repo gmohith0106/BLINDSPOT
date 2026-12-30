@@ -1,0 +1,49 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "blindspot-backend": {
+      "root": "backend",
+      "framework": "fastapi",
+      "buildCommand": "pip install -r requirements.txt"
+    },
+    "blindspot-frontend": {
+      "root": "frontend",
+      "framework": "nextjs",
+      "buildCommand": "npm install && npm run build",
+      "bindings": [
+        {
+          "type": "service",
+          "service": "blindspot-backend",
+          "format": "url",
+          "env": "BACKEND_URL"
+        }
+      ]
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": {
+        "service": "blindspot-backend"
+      }
+    },
+    {
+      "source": "/docs",
+      "destination": {
+        "service": "blindspot-backend"
+      }
+    },
+    {
+      "source": "/openapi.json",
+      "destination": {
+        "service": "blindspot-backend"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "blindspot-frontend"
+      }
+    }
+  ]
+}
