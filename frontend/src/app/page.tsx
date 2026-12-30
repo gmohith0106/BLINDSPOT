@@ -30,26 +30,25 @@ const FEATURES = [
 
 export default function LandingPage() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#f7faf8] text-[#172b22] overflow-hidden relative">
-      <Scroll3DBackground />
+    <div className="min-h-screen flex flex-col bg-transparent text-[#F4FFF9] overflow-hidden relative">
       {/* Top Navbar */}
-      <header className="border-b border-[#e3ebe5] bg-[#f7faf8]/90 backdrop-blur sticky top-0 z-30">
+      <header className="border-b border-white/10 bg-[#071C1B]/50 backdrop-blur-md sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          <div className="flex items-center gap-2.5 font-bold text-lg">
+          <div className="flex items-center gap-2.5 font-bold text-lg text-white">
             <div className="w-8 h-8 rounded-lg bg-[#2d6a4f] flex items-center justify-center text-white">
               <Shield className="w-5 h-5" />
             </div>
             <span>BLINDSPOT</span>
           </div>
-          <nav className="hidden md:flex items-center gap-6 text-sm text-[#52665a]">
-            <Link href="/dashboard" className="hover:text-[#2d6a4f] transition-colors">
+          <nav className="hidden md:flex items-center gap-6 text-sm text-white/85">
+            <Link href="/dashboard" className="hover:text-[#74c69d] transition-colors">
               Dashboard
             </Link>
-            <Link href="/schemes" className="hover:text-[#2d6a4f] transition-colors">
-              Schemes
+            <Link href="/schemes" className="hover:text-[#74c69d] transition-colors">
+              Explore schemes
             </Link>
-            <Link href="/about" className="hover:text-[#2d6a4f] transition-colors">
-              Methodology
+            <Link href="/about" className="hover:text-[#74c69d] transition-colors">
+              Our approach
             </Link>
             <Link
               href="/login"
@@ -86,31 +85,30 @@ export default function LandingPage() {
             transition={{ duration: 0.5 }}
             className="max-w-3xl"
           >
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#eaf5ec] border border-[#d8f3dc] text-[#2d6a4f] text-xs font-semibold mb-6">
-              AI-Assisted Welfare Exclusion Detection
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#74c69d]/15 text-[#74c69d] text-xs font-semibold mb-6">
+              BENEFITS SHOULD REACH EVERYONE
             </span>
-            <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-tight text-[#172b22]">
-              Making potential{" "}
-              <span className="text-[#2d6a4f]">
-                welfare exclusion
-              </span>{" "}
-              visible.
+            <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-tight text-white">
+              A benefit should reach the person it was{" "}
+              <span className="text-[#74c69d]">
+                created for.
+              </span>
             </h1>
-            <p className="mt-6 text-lg text-[#64776c] leading-relaxed">
-              BLINDSPOT helps citizens identify possible errors in benefit applications before submission, and helps administrators discover recurring data-quality problems across large datasets.
+            <p className="mt-6 text-lg text-white/85 leading-relaxed">
+              Explore public support, make sense of requirements, and get clear guidance on what to check next.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
               <Link
-                href="/investigate"
+                href="/schemes"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#2d6a4f] hover:bg-[#24583f] text-white font-semibold transition-all shadow-sm"
               >
-                Launch Application Investigator
+                Explore support areas
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 href="/dashboard"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-[#f2f8f3] text-[#2d6a4f] border border-[#e3ebe5] font-semibold transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white backdrop-blur-md font-semibold transition-all"
               >
                 Open Analytics Dashboard
               </Link>
