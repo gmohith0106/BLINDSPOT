@@ -22,12 +22,6 @@
   },
   "rewrites": [
     {
-      "source": "/",
-      "destination": {
-        "service": "blindspot-backend"
-      }
-    },
-    {
       "source": "/api/(.*)",
       "destination": {
         "service": "blindspot-backend"
