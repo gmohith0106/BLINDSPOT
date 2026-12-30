@@ -175,7 +175,8 @@ def serve_frontend():
 
 @app.get("/portal")
 def redirect_portal():
-    return RedirectResponse(url="http://localhost:3000/dashboard")
+    frontend_url = os.environ.get("FRONTEND_URL", "http://localhost:3000")
+    return RedirectResponse(url=f"{frontend_url}/dashboard")
 
 
 @app.get("/portal.html")
